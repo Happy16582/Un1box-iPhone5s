@@ -561,8 +561,7 @@ internal class DeviceShell(skin: DeviceSkin, private val hw: DeviceHardware) {
                 optics.microphone(this, -17.27f, -55.55f, .47f)
                 if (hw == DeviceHardware.PHONE_5S) {
                     // iPhone 5s True Tone flash: two adjacent warm/cool LED emitters.
-                    optics.flash(this, -13.25f, -55.55f, 1.55f, pose)
-                    optics.flash(this, -10.75f, -55.55f, 1.55f, pose)
+                    optics.flashDual(this, -13.25f, -55.55f, 1.8f, pose)
                 } else optics.flash(this, -13.25f, -55.55f, 1.8f, pose)
             }
             DeviceHardware.TOUCH, DeviceHardware.TOUCH_2, DeviceHardware.TOUCH_3, DeviceHardware.TOUCH_4 -> {
