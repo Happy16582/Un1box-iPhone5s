@@ -23,7 +23,7 @@ Discord: https://discord.gg/ZpEkAV47H9 · Telegram: https://t.me/hyperhle
 ## Download
 
 [Releases](https://github.com/Happy16582/Un1box-iPhone5s-iPhone5s/releases). CI builds every commit, and a run's `app_version` input
-(9.0 by default) is the version Settings shows. The plain Chestnut release, desktop builds included, is
+(9.0 by default) is the version Settings shows. The upstream Chestnut release, desktop builds included, is
 [upstream](https://github.com/blake-lucas/Chestnut/releases/latest), v0.0.16. Un1box-iPhone5s is still early and things
 can change between versions.
 
@@ -48,8 +48,8 @@ can change between versions.
 | Platform | Build | Status |
 | --- | --- | --- |
 | **Android** | APK, ARM64 (Android 10+) | **This is Un1box-iPhone5s.** Tested on a Poco F3 and a Pixel 10. Graphics, audio, touch, tilt, the back camera and IPA installs work; the Legacy Store browses like the website, with installs queued in the background. |
-| Linux | x86_64 AppImage | Chestnut frontend. Boot, input, accelerated graphics, audio, the Legacy Store and IPA installs work; prepares devices with `firmwarekit`. |
-| Windows | x86_64 ZIP | Chestnut preview. Boot, graphics, audio and store installs confirmed by users. Cannot prepare devices yet: copy a prepared `.itbase`. |
+| Linux | x86_64 AppImage | Un1box-iPhone5s desktop frontend. Boot, input, accelerated graphics, audio, the Legacy Store and IPA installs work; prepares devices with `firmwarekit`. |
+| Windows | x86_64 ZIP | Un1box-iPhone5s preview. Boot, graphics, audio and store installs confirmed by users. Cannot prepare devices yet: copy a prepared `.itbase`. |
 | macOS | Apple Silicon app ZIP | The shared desktop UI builds and packages; guest services are not fully checked, and it needs macOS 26. Upstream's [Light Touch for Mac](https://github.com/samhenrigold/LightTouchMac/releases) is the tested Mac app. |
 
 ## Getting started
