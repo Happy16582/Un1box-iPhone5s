@@ -23,6 +23,9 @@ class DeviceOrderTest {
         assertEquals("iPhone 5s", shortProductName("iPhone6,2"))
         assertEquals(DeviceHardware.PHONE_5S, DeviceHardware.forBoard("n51ap"))
         assertEquals(DeviceHardware.PHONE_5S, DeviceHardware.forBoard("n53ap"))
+        assertEquals("Apple A7 + M7", boardSpecs("n51ap")?.chip)
+        assertEquals("Apple A7 + M7", boardSpecs("n53ap")?.chip)
+        assertEquals(DeviceHardware.PHONE_5S.skin.width, DeviceSkin.forBoard("n53ap").width)
     }
 
     @Test fun originalIpodTouchIsLabeledAsFirstGeneration() {
