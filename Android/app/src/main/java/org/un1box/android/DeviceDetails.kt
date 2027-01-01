@@ -29,7 +29,8 @@ import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
 
 /** The hardware a board stands for, as on the real device. */
-internal data class BoardSpecs(val chip: String, val cpu: String, val gpu: String, val memory: String, val screen: String)
+internal data class BoardSpecs(val chip: String, val cpu: String, val gpu: String, val memory: String, val screen: String,
+                              val camera: String? = null, val biometrics: String? = null)
 
 internal fun boardSpecs(board: String): BoardSpecs? = when (board) {
     "n45ap", "m68ap", "n82ap" -> BoardSpecs("Samsung S5L8900", "ARM1176JZF-S, 412 MHz", "PowerVR MBX Lite", "128 MB", "320 × 480")
@@ -40,7 +41,7 @@ internal fun boardSpecs(board: String): BoardSpecs? = when (board) {
     "n90ap" -> BoardSpecs("Apple A4", "ARM Cortex-A8, 800 MHz", "PowerVR SGX535", "512 MB", "640 × 960 (Retina)")
     "k48ap" -> BoardSpecs("Apple A4", "ARM Cortex-A8, 1 GHz", "PowerVR SGX535", "256 MB", "768 × 1024")
     "n42ap" -> BoardSpecs("Apple A6", "Apple Swift (2 cores), 1.3 GHz", "PowerVR SGX543MP3", "1 GB", "640 × 1136 (Retina)")
-    "n51ap", "n53ap" -> BoardSpecs("Apple A7 + M7", "Apple Cyclone (64-bit, 2 cores), 1.3 GHz", "PowerVR G6430", "1 GB LPDDR3", "640 × 1136 (Retina, 326 ppi)")
+    "n51ap", "n53ap" -> BoardSpecs("Apple A7 + M7", "Apple Cyclone (64-bit, 2 cores), 1.3 GHz", "PowerVR G6430", "1 GB LPDDR3", "640 × 1136 (Retina, 326 ppi)", "8 MP rear iSight with dual-LED True Tone flash; 1.2 MP front FaceTime camera (720p)", "Touch ID fingerprint sensor in the Home button")
     else -> null
 }
 
@@ -137,6 +138,8 @@ internal fun DeviceDetails(device: DeviceSummary, onClose: () -> Unit) {
                             Fact("GPU", s.gpu)
                             Fact("Memory", s.memory)
                             Fact("Screen", s.screen)
+                            s.camera?.let { Fact("Camera", it) }
+                            s.biometrics?.let { Fact("Biometrics", it) }
                             Fact("Motion sensors", listOfNotNull("accelerometer".takeIf { device.accelerometer }, "gyroscope".takeIf { device.gyroscope })
                                 .joinToString(" and ").replaceFirstChar { it.uppercase() }.ifEmpty { "None" })
                         }
