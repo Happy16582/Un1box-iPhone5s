@@ -1,6 +1,6 @@
 [package]
 name = "lighttouch"
-description = "Chestnut for Linux, Windows and macOS"
+description = "Un1box-iPhone5s desktop preview for Linux, Windows and macOS"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
