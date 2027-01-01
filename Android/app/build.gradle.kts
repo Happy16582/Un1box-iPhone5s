@@ -40,7 +40,7 @@ android {
         versionName = appVersion + (if (jailbreak) "-jailbreak" else "")
         // The launcher label, through a resource because a manifest string cannot be renamed per build:
         // two "Un1box" icons side by side would be a guess, not a choice.
-        resValue("string", "app_name", if (jailbreak) "Un1box JB" else "Un1box")
+        resValue("string", "app_name", if (jailbreak) "Un1box-iPhone5s JB" else "Un1box-iPhone5s")
         buildConfigField("long", "SHUTDOWN_GRACE_MS", "${shutdownGraceMs}L")
         buildConfigField("boolean", "JAILBREAK", "$jailbreak")
         buildConfigField("String", "GIT_COMMIT", "\"$gitCommit\"")
