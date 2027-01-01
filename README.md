@@ -3,8 +3,7 @@
 <p align="center"><img src="./Picsart_26-10-25_03-23-04-384.jpg" alt="Un1box-iPhone5s" width="700"></p>
 
 **Un1box-iPhone5s** runs classic iPhone OS and iOS on Android: pick a device and a version, prepare it on the phone, and a
-real, touchable iOS device appears in a window. **Android only, for now** — the desktop ports here still ship
-under their **Chestnut** names, unchanged. The interface speaks Simplified Chinese
+real, touchable iOS device appears in a window. **Android only, for now** — the desktop ports share the **Un1box-iPhone5s** brand as preview builds; Android remains the supported product. The interface speaks Simplified Chinese
 ([docs/TRANSLATION.md](docs/TRANSLATION.md)).
 
 It is a fork of **[Chestnut](https://github.com/blake-lucas/Chestnut)** — and of
@@ -22,7 +21,7 @@ Discord: https://discord.gg/ZpEkAV47H9 · Telegram: https://t.me/hyperhle
 
 ## Download
 
-[Releases](https://github.com/Happy16582/Un1box-iPhone5s-iPhone5s/releases). CI builds every commit, and a run's `app_version` input
+[Releases](https://github.com/Happy16582/Un1box-iPhone5s/releases). CI builds every commit, and a run's `app_version` input
 (9.0 by default) is the version Settings shows. The upstream Chestnut release, desktop builds included, is
 [upstream](https://github.com/blake-lucas/Chestnut/releases/latest), v0.0.16. Un1box-iPhone5s is still early and things
 can change between versions.
