@@ -25,7 +25,7 @@ class EngineService : Service() {
     private val stopping = AtomicBoolean(false)
     private val alive = AtomicBoolean(true)
     @Volatile private var audio: AudioTrack? = null
-    /** The guest's audio plays (mixed with other apps' audio: Un1box takes no audio focus). */
+    /** The guest's audio plays (mixed with other apps' audio: Un1box-iPhone5s takes no audio focus). */
     @Volatile private var audioOn = false
     private val touchAdmissionGuard = Any()
     private val lifecycleAdmission = WorkerLifecycleAdmission()
@@ -572,7 +572,7 @@ class EngineService : Service() {
     override fun onCreate() {
         super.onCreate()
         AppLog.attach(applicationContext, "engine")
-        // A worker that ended its device is replaced by a fresh one while Un1box stays bound, and Android carries
+        // A worker that ended its device is replaced by a fresh one while Un1box-iPhone5s stays bound, and Android carries
         // the old one's foreground state over: its "running" notification stayed up with nothing running.
         stopForeground(STOP_FOREGROUND_REMOVE)
         detailedTimingThread.scheduleWithFixedDelay({
@@ -749,7 +749,7 @@ class EngineService : Service() {
     }
     private fun audioAttributes() = AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_GAME).setContentType(AudioAttributes.CONTENT_TYPE_MUSIC).build()
     /**
-     * Guest audio starts with the guest and mixes with whatever else plays: Un1box requests no audio focus, so
+     * Guest audio starts with the guest and mixes with whatever else plays: Un1box-iPhone5s requests no audio focus, so
      * music or a video playing in the background carries on, and another app's audio never pauses the guest.
      */
     private fun startAudioOutput() { lifecycleAdmission.run {
@@ -833,7 +833,7 @@ class EngineService : Service() {
                     checkedAt = now
                     val permitted = checkSelfPermission(android.Manifest.permission.RECORD_AUDIO) == android.content.pm.PackageManager.PERMISSION_GRANTED
                     if (microphoneWanted && !permitted && microphoneError.isEmpty()) {
-                        microphoneError = "Microphone off: Un1box has no microphone permission. Turn the switch off and on again to grant it."
+                        microphoneError = "Microphone off: Un1box-iPhone5s has no microphone permission. Turn the switch off and on again to grant it."
                     }
                     wanted = microphoneWanted && !stopping.get() && !userPaused && !focusPaused &&
                         Native.micCapturing() && permitted
@@ -899,7 +899,7 @@ class EngineService : Service() {
     private fun startCamera() {
         if (camera != null || !cameraWanted || stopping.get() || !alive.get()) return
         if (checkSelfPermission(android.Manifest.permission.CAMERA) != android.content.pm.PackageManager.PERMISSION_GRANTED) {
-            cameraError = "Camera off: Un1box has no camera permission. Turn the switch off and on again to grant it."
+            cameraError = "Camera off: Un1box-iPhone5s has no camera permission. Turn the switch off and on again to grant it."
             return
         }
         val capture = CameraCapture(applicationContext) { problem -> if (camera != null) cameraError = problem }
@@ -964,7 +964,7 @@ class EngineService : Service() {
         startForeground(1, notification())
         foregrounded = true
     }
-    /** The notification follows the device: running, paused (Un1box left), or shutting down. */
+    /** The notification follows the device: running, paused (Un1box-iPhone5s left), or shutting down. */
     private fun updateNotification() {
         if (foregrounded) getSystemService(NotificationManager::class.java).notify(1, notification())
     }
@@ -979,7 +979,7 @@ class EngineService : Service() {
             else -> "Running. Tap to go back to it."
         }
         return Notification.Builder(this, "guest").setSmallIcon(android.R.drawable.ic_media_play)
-            .setContentTitle(deviceName.ifEmpty { "Un1box" }).setContentText(text).setContentIntent(launch).setOngoing(true).build()
+            .setContentTitle(deviceName.ifEmpty { "Un1box-iPhone5s" }).setContentText(text).setContentIntent(launch).setOngoing(true).build()
     }
     /**
      * Teaches the guest about the proxy once its tools answer. Its own thread: waiting for iOS to boot is a minute's
