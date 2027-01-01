@@ -16,7 +16,7 @@ import java.security.MessageDigest
 internal data class CatalogFirmware(
     val id: String, val board: String, val productType: String, val version: String, val build: String,
     val released: String, val prerelease: String, val sha1: String, val bytes: Long, val urls: List<String>,
-    /** The catalog's own label: available, experimental or untested (upstream's checks, not Un1box's). */
+    /** The catalog's own label: available, experimental or untested (upstream's checks, not Un1box-iPhone5s's). */
     val status: String = "",
 ) {
     /** "3.1.3", or "4.2 beta 2" for a developer build. */
@@ -32,22 +32,22 @@ internal data class CatalogFirmware(
     /** The prepare screen's line under the support label; the desktop's Firmware::support_detail says the same. */
     val supportDetail get() = when {
         // The iPhone 5 runs everything it was tried with, at a fraction of the other boards' speed.
-        support == Support.EXPERIMENTAL && board == "n42ap" -> "Works on Un1box, but runs much slower than the other devices for now."
+        support == Support.EXPERIMENTAL && board == "n42ap" -> "Works on Un1box-iPhone5s, but runs much slower than the other devices for now."
         else -> support.detail
     }
 }
 
-/** How far a firmware has been tried: Un1box's own compatibility runs first, then the catalog's label. */
+/** How far a firmware has been tried: Un1box-iPhone5s's own compatibility runs first, then the catalog's label. */
 internal enum class Support(val label: String, val detail: String) {
-    TESTED("Tested", "Checked on Un1box for Android."),
-    TESTED_SLOW("Tested, slow", "Checked on Un1box for Android, but slower than the iPod touch 2G on iOS 3.1.3."),
-    EXPERIMENTAL("Experimental", "Starts in Light Touch for Mac's checks; not yet checked on Un1box for Android."),
+    TESTED("Tested", "Checked on Un1box-iPhone5s for Android."),
+    TESTED_SLOW("Tested, slow", "Checked on Un1box-iPhone5s for Android, but slower than the iPod touch 2G on iOS 3.1.3."),
+    EXPERIMENTAL("Experimental", "Starts in Light Touch for Mac's checks; not yet checked on Un1box-iPhone5s for Android."),
     UNTESTED("Untested", "Nobody has tried these yet. They may not start."),
     ;
     val tested get() = this == TESTED || this == TESTED_SLOW
 }
 
-/** Firmwares that pass Un1box's compatibility runs on Android (docs/COMPATIBILITY.md). */
+/** Firmwares that pass Un1box-iPhone5s's compatibility runs on Android (docs/COMPATIBILITY.md). */
 internal val testedFirmwares = setOf(
     "n72ap-7E18", "n72ap-8C148",  // iPod touch 2G 3.1.3, 4.2.1
     "n18ap-8C148",  // iPod touch 3G 4.2.1
@@ -57,11 +57,11 @@ internal val testedFirmwares = setOf(
     "k48ap-9B206",  // iPad 5.1.1
 )
 
-/** Firmwares that work on Un1box but stay Experimental (the iPhone 5): listed with the tested devices. */
+/** Firmwares that work on Un1box-iPhone5s but stay Experimental (the iPhone 5): listed with the tested devices. */
 internal val workingFirmwares = setOf("n42ap-14G61")
 
 /**
- * The first generation, whose iPhone OS 1 systems boot and run on Un1box: the iPod touch 1G and the original
+ * The first generation, whose iPhone OS 1 systems boot and run on Un1box-iPhone5s: the iPod touch 1G and the original
  * iPhone (S5L8900). Upstream used to report a white screen here; that is gone, checked on a phone 2026-12-23,
  * so every version of theirs the catalog carries is Tested whatever the catalog says of it.
  */
