@@ -36,10 +36,10 @@ android {
         // A fixed code so successive builds update each other in place; the name is what changes.
         versionCode = 15
         // Which build is running, in Settings and in a profile: the jailbreak app id already tells them
-        // apart, and this is what a person reads off the phone ("Un1box 9.1").
+        // apart, and this is what a person reads off the phone ("Un1box-iPhone5s 9.1").
         versionName = appVersion + (if (jailbreak) "-jailbreak" else "")
         // The launcher label, through a resource because a manifest string cannot be renamed per build:
-        // two "Un1box" icons side by side would be a guess, not a choice.
+        // two "Un1box-iPhone5s" icons side by side would be a guess, not a choice.
         resValue("string", "app_name", if (jailbreak) "Un1box-iPhone5s JB" else "Un1box-iPhone5s")
         buildConfigField("long", "SHUTDOWN_GRACE_MS", "${shutdownGraceMs}L")
         buildConfigField("boolean", "JAILBREAK", "$jailbreak")
@@ -152,7 +152,7 @@ val sourceRevision = providers.gradleProperty("sourceRevision").orElse(
         .standardOutput.asText.map { it.trim() }
 )
 val sourceReference = providers.gradleProperty("sourceReference").orElse(
-    sourceRevision.map { "https://github.com/KlugKlugTG/Un1box/tree/$it" }
+    sourceRevision.map { "https://github.com/Happy16582/Un1box-iPhone5s/tree/$it" }
 )
 // firmwarekit (crates/lighttouch-firmware, Rust), the preparer every port shares (-PfirmwareKitDir: scripts/build.sh
 // firmwarekit-android): it ships as libfirmwarekit.so in nativeLibraryDir with the notices of what it links;
