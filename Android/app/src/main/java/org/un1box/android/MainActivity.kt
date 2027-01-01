@@ -128,7 +128,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
         if (uri == null) { logsBusy = false; file?.delete(); return@registerForActivityResult }
         if (file == null || !file.isFile) {
             runCatching { DocumentsContract.deleteDocument(contentResolver, uri) }
-            logsBusy = false; error = "Couldn't save the logs: Un1box was closed while the save dialog was open. Try Export logs again."
+            logsBusy = false; error = "Couldn't save the logs: Un1box-iPhone5s was closed while the save dialog was open. Try Export logs again."
             return@registerForActivityResult
         }
         Thread({
@@ -192,7 +192,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
     private var hitchNotice by mutableStateOf<String?>(null)
     private var hitchReport by mutableStateOf<Uri?>(null)
     private var hitchResume = false
-    // The guest was running when Un1box left the screen; resume it on return (settings.autoResume).
+    // The guest was running when Un1box-iPhone5s left the screen; resume it on return (settings.autoResume).
     private var pausedByBackground = false
     private var askedNotifications = false
     private val idleHook: () -> Unit = ::installsFinished
@@ -206,7 +206,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
     private var preparationOpen by mutableStateOf(false)
     private val prep = PrepareState()
     private var preparedImported = ""
-    /** A preparation that finished while Un1box was closed: added as soon as the device worker is up. */
+    /** A preparation that finished while Un1box-iPhone5s was closed: added as soon as the device worker is up. */
     private var addRetainedWhenReady = false
     // A finished run the user went back from; the worker keeps reporting it until it is replaced.
     private var dismissedRun = ""
@@ -354,7 +354,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
         }
     }
     /**
-     * Run the panel at 60 Hz while Un1box is in front, the way Google Maps does. The guest is a
+     * Run the panel at 60 Hz while Un1box-iPhone5s is in front, the way Google Maps does. The guest is a
      * 60 Hz device: at 120 Hz each of its frames must also land on the right one of two refreshes,
      * which the presenter can only keep by tracking the display's phase (frame_pacer.h), and the
      * Pixel 10 kept 120 Hz despite the guest surface's 60 Hz fixed-source request. A preferred
@@ -672,7 +672,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
             val stopWatching = watchTransfer(worker, state)
             val result = try {
                 (contentResolver.openFileDescriptor(uri, "w") ?: error("the file couldn't be opened")).let { out ->
-                    worker.exportDevice(device.id, out, "Un1box-iPhone5s ${BuildConfig.VERSION_NAME} (Android)").also { runCatching { out.close() } }
+                    worker.exportDevice(device.id, out, "Un1box-iPhone5s-iPhone5s ${BuildConfig.VERSION_NAME} (Android)").also { runCatching { out.close() } }
                 }
             } catch (e: Exception) { e.message ?: "the device worker stopped" } finally { stopWatching() }
             val seconds = (SystemClock.elapsedRealtime() - started) / 1000.0
@@ -909,7 +909,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
         Thread({
             try {
                 val uri = saveHitchReport(applicationContext, data, from, to)
-                handler.post { hitchSaving = false; hitchReport = uri; hitchNotice = "Saved to Download/Un1box-iPhone5s" }
+                handler.post { hitchSaving = false; hitchReport = uri; hitchNotice = "Saved to Download/Un1box-iPhone5s-iPhone5s" }
             } catch (e: Exception) { handler.post { hitchSaving = false; hitchNotice = "Could not save: ${e.message}" } }
         }, "hitch-report").start()
     }
@@ -925,7 +925,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
     private fun scanFolder(tree: Uri, onFound: (() -> Unit)? = null) {
         val root = DocumentFile.fromTreeUri(this, tree) ?: return
         Thread({
-            // The folder itself, then one level down (e.g. Un1box-assets/ inside the chosen folder).
+            // The folder itself, then one level down (e.g. Un1box-iPhone5s-assets/ inside the chosen folder).
             val candidates = root.listFiles().toList() + root.listFiles().filter { it.isDirectory }.flatMap { it.listFiles().toList() }
             val files = candidates.filter { it.isFile }
             // Light Touch for Mac's packed base is a folder (index.json, files/, nand/); older ones are one .itbase file.
@@ -989,7 +989,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
     }
     private fun createDevice() {
         val system = setup.system ?: return
-        val worker = engine ?: run { setup.error = "Un1box-iPhone5s is still starting; try again in a moment."; return }
+        val worker = engine ?: run { setup.error = "Un1box-iPhone5s-iPhone5s is still starting; try again in a moment."; return }
         val rom = setup.rom; val requested = setup.name.trim()
         val before = records.mapNotNull { it.getString("id") }.toSet()
         setup.step = SetupStep.CREATING; setup.error = ""; setup.phase = ""; busy = true
@@ -1006,7 +1006,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
                 val started = System.nanoTime()
                 val stopWatching = watchImport(worker) { text, fraction -> setup.phase = text; setup.progress = fraction }
                 val result = try { worker.importDevice(source.absolutePath, "", romPath, "", sha256) } finally { stopWatching() }
-                android.util.Log.i("Un1box", "Device import took ${(System.nanoTime() - started) / 1_000_000} ms")
+                android.util.Log.i("Un1box-iPhone5s", "Device import took ${(System.nanoTime() - started) / 1_000_000} ms")
                 require(result.isEmpty()) { result }
                 // The record exists from here on: a failed rename or select keeps it (under its
                 // firmware name, unselected) rather than sending the user back to import it again.
@@ -1014,7 +1014,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
                 val all = worker.records().toList()
                 val created = all.firstOrNull { it.getString("id") !in before } ?: error("The new device did not appear in the library")
                 val id = created.getString("id") ?: ""
-                // The guest tools built into Un1box, matched to the new device's board and build.
+                // The guest tools built into Un1box-iPhone5s, matched to the new device's board and build.
                 val tools = GuestTools.forDevice(this, created.getString("board") ?: "", created.getString("build") ?: "")
                 val toolsResult = tools?.let { handler.post { setup.phase = "Adding guest tools…"; setup.progress = -1f }; worker.setGuestPackage(id, it.absolutePath) } ?: ""
                 val name = requested.ifEmpty { defaultDeviceName(created.getString("board") ?: "", created.getString("build") ?: "", firmwareTargets,
@@ -1028,7 +1028,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
                     if (selected) { setup.created = shown; setup.step = SetupStep.DONE }
                     else { overlay = null; notice = "Added $shown; stop the running device to switch to it" }
                     if (renamed.isNotEmpty()) error = "Added the device, but could not name it \"$name\": $renamed"
-                    else if (toolsResult.isNotEmpty()) error = "Added the device, but could not add Un1box's guest tools: $toolsResult"
+                    else if (toolsResult.isNotEmpty()) error = "Added the device, but could not add Un1box-iPhone5s's guest tools: $toolsResult"
                 }
             } catch (e: Exception) {
                 handler.post {
@@ -1061,7 +1061,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
         putString("timings", PreparationNote.read(this@MainActivity)?.takeIf { it.optString("destination") == retainedPreparedOutput }?.optString("timings") ?: "")
     }
     /**
-     * The preparation worker's note of a run Un1box was closed or restarted during (PreparationNote): show it
+     * The preparation worker's note of a run Un1box-iPhone5s was closed or restarted during (PreparationNote): show it
      * again if it is still going, add its device if it finished, say why if it failed or Android ended it.
      */
     private fun resumePreparation() {
@@ -1161,7 +1161,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
     /**
      * Prepare device: downloads what is missing (the boot ROM, the IPSW), then prepares, without another tap. The
      * download service is held from the tap until preparation's own service has started, so the hand-over works with
-     * Un1box in the background (a foreground service may start another).
+     * Un1box-iPhone5s in the background (a foreground service may start another).
      */
     private fun prepareDevice() {
         if (preparationActive() || busy || prep.autoPrepare || IpswDownload.running || prep.romChecking) return
@@ -1196,7 +1196,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
         val selectedRom = if (needsBootrom(chosen.board)) prep.romPath else ""
         prep.importError = ""
         prep.preparation = Bundle().apply { putString("state", "starting"); putString("firmwareId", chosen.id) }
-        // Refused when Un1box is in the background without a foreground service; preparation still runs.
+        // Refused when Un1box-iPhone5s is in the background without a foreground service; preparation still runs.
         runCatching { startForegroundService(Intent(this, FirmwareService::class.java)) }
         Thread({
             try {
@@ -1343,7 +1343,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
                             if (total > 0) handler.post { prep.ipswChecking = "Copying and checking… ${done * 100 / total}%" }
                         }
                     }
-                } ?: throw IpswRefused("Un1box-iPhone5s can't read that file.")
+                } ?: throw IpswRefused("Un1box-iPhone5s-iPhone5s can't read that file.")
                 val sha1 = digest.digest().joinToString("") { "%02x".format(it) }
                 if (chosen.sha1.isNotEmpty() && sha1 == chosen.sha1) {
                     val target = File(partial.parentFile, chosen.fileName)
@@ -1528,7 +1528,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
                     if (providerError.isNotEmpty()) {
                         handler.post {
                             if (engine?.asBinder() == worker.asBinder()) {
-                                error = "${graphicsProvider.label} graphics provider unavailable: $providerError. Restart Un1box-iPhone5s to reset the graphics driver."
+                                error = "${graphicsProvider.label} graphics provider unavailable: $providerError. Restart Un1box-iPhone5s-iPhone5s to reset the graphics driver."
                                 status = "failed"
                                 guestStartRequested = false
                             }
@@ -1536,7 +1536,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
                         return@Thread
                     }
                 }
-                // Newer guest tools in this build of Un1box reach existing devices here; a failure leaves the old ones.
+                // Newer guest tools in this build of Un1box-iPhone5s reach existing devices here; a failure leaves the old ones.
                 try { GuestTools.newerFor(this, request.recordId)?.let { tools ->
                     val result = worker.setGuestPackage(request.recordId, tools.absolutePath)
                     if (result.isEmpty()) AppLog.i("Guest tools updated for ${request.recordId.take(8)} to ${tools.name}") else AppLog.w("Guest tools not updated: $result")
@@ -1598,7 +1598,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
                 val values = ContentValues().apply {
                     put(MediaStore.Images.Media.DISPLAY_NAME, File(path).name)
                     put(MediaStore.Images.Media.MIME_TYPE, "image/png")
-                    put(MediaStore.Images.Media.RELATIVE_PATH, "Pictures/Un1box-iPhone5s")
+                    put(MediaStore.Images.Media.RELATIVE_PATH, "Pictures/Un1box-iPhone5s-iPhone5s")
                     put(MediaStore.Images.Media.IS_PENDING, 1)
                 }
                 val uri = contentResolver.insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, values) ?: error("Cannot create screenshot")
@@ -1607,7 +1607,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
                     values.clear(); values.put(MediaStore.Images.Media.IS_PENDING, 0)
                     contentResolver.update(uri, values, null, null)
                 } catch (e: Exception) { contentResolver.delete(uri, null, null); throw e }
-                handler.post { notice = "Screenshot saved to Pictures/Un1box-iPhone5s" }
+                handler.post { notice = "Screenshot saved to Pictures/Un1box-iPhone5s-iPhone5s" }
             } catch (e: Exception) { handler.post { error = e.message ?: "Screenshot failed" } }
         }, "screenshot").start()
     }
@@ -1738,7 +1738,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
         super.onPostResume()
         displayOwnerTicket = DisplayOwners.active.focusChanged(this, hasWindowFocus())
         displayView?.attachActiveSurface()
-        // Coming back to a guest Un1box paused on the way out: carry on, once the display is reattached.
+        // Coming back to a guest Un1box-iPhone5s paused on the way out: carry on, once the display is reattached.
         if (pausedByBackground && settings.autoResume) handler.postDelayed({
             if (pausedByBackground && active && displayResumed && status == "paused") setPaused(false)
             pausedByBackground = false
@@ -1773,7 +1773,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
         DisplayOwners.active.stopped(this, displayOwnerTicket)
         handler.removeCallbacks(poll); monitor.setActive(false, false); super.onStop()
     }
-    /** The install queue emptied. With Un1box off screen the guest pauses now, as it would have on leaving, and resumes on return. */
+    /** The install queue emptied. With Un1box-iPhone5s off screen the guest pauses now, as it would have on leaving, and resumes on return. */
     private fun installsFinished() {
         if (active || status != "running" || !sessionOwned || overlay == Screen.HITCH) return
         val worker = engine ?: return
