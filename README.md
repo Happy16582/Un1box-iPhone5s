@@ -1,8 +1,8 @@
-# Un1box
+# Un1box-iPhone5s
 
-<p align="center"><img src="./Picsart_26-10-25_03-23-04-384.jpg" alt="Un1box" width="700"></p>
+<p align="center"><img src="./Picsart_26-10-25_03-23-04-384.jpg" alt="Un1box-iPhone5s" width="700"></p>
 
-**Un1box** runs classic iPhone OS and iOS on Android: pick a device and a version, prepare it on the phone, and a
+**Un1box-iPhone5s** runs classic iPhone OS and iOS on Android: pick a device and a version, prepare it on the phone, and a
 real, touchable iOS device appears in a window. **Android only, for now** — the desktop ports here still ship
 under their **Chestnut** names, unchanged. The interface speaks Simplified Chinese
 ([docs/TRANSLATION.md](docs/TRANSLATION.md)).
@@ -10,7 +10,7 @@ under their **Chestnut** names, unchanged. The interface speaks Simplified Chine
 It is a fork of **[Chestnut](https://github.com/blake-lucas/Chestnut)** — and of
 [Light Touch for Mac](https://github.com/samhenrigold/LightTouchMac) before it — on the shared
 [qemu-ios engine](https://github.com/blake-lucas/qemu-ios). Chestnut gave this project its emulator, its device
-preparation and most of its code; Un1box adds its own Android app, name and direction. The settings, store, device
+preparation and most of its code; Un1box-iPhone5s adds its own Android app, name and direction. The settings, store, device
 library and prepared-system format are the same, so either app opens the other's devices, and one prepared system
 can back several saved devices, each with its own storage.
 
@@ -22,9 +22,9 @@ Discord: https://discord.gg/ZpEkAV47H9 · Telegram: https://t.me/hyperhle
 
 ## Download
 
-[Releases](https://github.com/KlugKlugTG/Un1box/releases). CI builds every commit, and a run's `app_version` input
+[Releases](https://github.com/Happy16582/Un1box-iPhone5s-iPhone5s/releases). CI builds every commit, and a run's `app_version` input
 (9.0 by default) is the version Settings shows. The plain Chestnut release, desktop builds included, is
-[upstream](https://github.com/blake-lucas/Chestnut/releases/latest), v0.0.16. Un1box is still early and things
+[upstream](https://github.com/blake-lucas/Chestnut/releases/latest), v0.0.16. Un1box-iPhone5s is still early and things
 can change between versions.
 
 ## Devices
@@ -35,7 +35,7 @@ can change between versions.
 | iPod touch 2G | 4.2.1 | **Tested** |
 | iPod touch 3G | 4.2.1 | **Tested** |
 | iPod touch 4G | 6.1.6 | **Tested**: on a Pixel 10, Infinity Blade and Infinity Blade II run at full speed, Epic Citadel at 60 fps. |
-| iPod touch 1G, original iPhone | iPhone OS 1 | **Tested**: they boot and run on Un1box (2026-12-23). |
+| iPod touch 1G, original iPhone | iPhone OS 1 | **Tested**: they boot and run on Un1box-iPhone5s (2026-12-23). |
 | iPhone 3GS | 5.1.1 | **Tested, slow** |
 | iPhone 4 | 4.2.1, 4.3.5 | **Tested, slow** |
 | iPhone 4 | 6.1.3 | **Tested** |
@@ -47,7 +47,7 @@ can change between versions.
 
 | Platform | Build | Status |
 | --- | --- | --- |
-| **Android** | APK, ARM64 (Android 10+) | **This is Un1box.** Tested on a Poco F3 and a Pixel 10. Graphics, audio, touch, tilt, the back camera and IPA installs work; the Legacy Store browses like the website, with installs queued in the background. |
+| **Android** | APK, ARM64 (Android 10+) | **This is Un1box-iPhone5s.** Tested on a Poco F3 and a Pixel 10. Graphics, audio, touch, tilt, the back camera and IPA installs work; the Legacy Store browses like the website, with installs queued in the background. |
 | Linux | x86_64 AppImage | Chestnut frontend. Boot, input, accelerated graphics, audio, the Legacy Store and IPA installs work; prepares devices with `firmwarekit`. |
 | Windows | x86_64 ZIP | Chestnut preview. Boot, graphics, audio and store installs confirmed by users. Cannot prepare devices yet: copy a prepared `.itbase`. |
 | macOS | Apple Silicon app ZIP | The shared desktop UI builds and packages; guest services are not fully checked, and it needs macOS 26. Upstream's [Light Touch for Mac](https://github.com/samhenrigold/LightTouchMac/releases) is the tested Mac app. |
@@ -87,7 +87,7 @@ python3 tests/i18n/run.py        # the Simplified-Chinese catalogue and its cove
 ## License and credits
 
 GPL version 2 or, at your option, any later version; see [LICENSE](LICENSE). Upstream authorship and licenses are
-retained. Un1box exists because of **[Chestnut](https://github.com/blake-lucas/Chestnut)** by blake-lucas,
+retained. Un1box-iPhone5s exists because of **[Chestnut](https://github.com/blake-lucas/Chestnut)** by blake-lucas,
 which builds on [Light Touch for Mac](https://github.com/samhenrigold/LightTouchMac) by Sam Henri Gold; its name
 and Android app are its own, the emulator underneath is theirs.
 
@@ -97,4 +97,4 @@ libplist, libtatsu, the upstream usbmuxd fork, iBoot32Patcher, FFmpeg, GLib, lib
 Swift and its Foundation, swift-crypto, ZIPFoundation and Unrar.swift with RARLAB's UnRAR. Preserve each package's
 bundled license and source notices.
 
-iPhone, iPod touch and iPad are trademarks of Apple Inc. Un1box is not affiliated with Apple.
+iPhone, iPod touch and iPad are trademarks of Apple Inc. Un1box-iPhone5s is not affiliated with Apple.
