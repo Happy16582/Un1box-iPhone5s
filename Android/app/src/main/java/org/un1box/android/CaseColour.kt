@@ -17,6 +17,7 @@ enum class CaseColour(val label: String, val face: Color, val rim: List<Color>) 
     BLACK("Black", Color(0xFF070708), listOf(Color(0xFF6E7076), Color(0xFF2E3036), Color(0xFF0E0F12))),
     WHITE("White", Color(0xFFF3F3F5), listOf(Color(0xFFFFFFFF), Color(0xFFC9CBD1), Color(0xFF8A8C93))),
     SILVER("Silver", Color(0xFF14161A), listOf(Color(0xFFF7F8FA), Color(0xFFA2A4AB), Color(0xFF3E4046))),
+    SILVER_WHITE("Silver / white front", Color(0xFFE5E6E8), listOf(Color(0xFFF7F8FA), Color(0xFFA2A4AB), Color(0xFF3E4046))),
     RED("Red", Color(0xFFC8102E), listOf(Color(0xFFFF7A70), Color(0xFFC8102E), Color(0xFF6B0A18))),
     BLUE("Blue", Color(0xFF1B4F9C), listOf(Color(0xFF7FA8E8), Color(0xFF1B4F9C), Color(0xFF0B2350))),
     GREEN("Green", Color(0xFF2E6B3F), listOf(Color(0xFF7FC79A), Color(0xFF2E6B3F), Color(0xFF12331E))),
