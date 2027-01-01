@@ -5,7 +5,7 @@ boots a fresh device for one catalog firmware (`n81ap-10B500` and so on), presse
 time to start, asks the guest tools which app is in front, shuts down, and records how far it got. It runs
 the same way on headless Linux and on an Android phone; Linux is the fast loop, the phone confirms.
 
-## Levels
+## iPhone 5s status\n\nThe Android device renderer now has an iPhone 5s chassis profile for both board identifiers (`n51ap` and `n53ap`), including its 4-inch 640 × 1136 panel geometry, A7/M7 hardware facts, Lightning connector, and dual-emitter True Tone flash. This is a **hardware-appearance profile only**, not guest support. The pinned QEMU iOS engine revision has no `n51ap`/`n53ap` machine or device-info entry, and this repository has no validated A7/S5L8960 board model, boot route, firmware preparation recipe, or compatibility result. The A7 is a 64-bit platform; reusing the iPhone 5 A6 or iPhone 4 A4 machine would be incorrect. Therefore iPhone 5s firmware is intentionally not advertised as preparable or bootable, and no iPhone 5s firmware is marked Tested.\n\n## Levels
 
 Each level needs the ones before it.
 
