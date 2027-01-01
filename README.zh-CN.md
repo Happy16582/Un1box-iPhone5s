@@ -5,8 +5,7 @@
 [English](README.md) · **简体中文**
 
 **Un1box-iPhone5s** 在 Android 上运行经典 iPhone OS 与 iOS：选一台设备、选一个版本，在手机上准备它，然后一个真正
-可触摸的 iOS 设备就出现在窗口里。**目前仅支持 Android** —— 本仓库里的桌面版（Linux、Windows、macOS）仍以
-**Chestnut** 的名字发布，没有改动。界面提供简体中文（[docs/TRANSLATION.md](docs/TRANSLATION.md)）。
+可触摸的 iOS 设备就出现在窗口里。**目前仅支持 Android** —— 桌面版也统一使用 **Un1box-iPhone5s** 品牌（预览构建）；目前正式支持的平台仍是 Android。界面提供简体中文（[docs/TRANSLATION.md](docs/TRANSLATION.md)）。
 
 它是 **[Chestnut](https://github.com/blake-lucas/Chestnut)** 的分支（更早还分自
 [Light Touch for Mac](https://github.com/samhenrigold/LightTouchMac)），建立在共用的
@@ -21,7 +20,7 @@ Discord：https://discord.gg/ZpEkAV47H9 · Telegram：https://t.me/hyperhle
 
 ## 下载
 
-[发布页](https://github.com/Happy16582/Un1box-iPhone5s-iPhone5s/releases)。CI 每次提交都会构建，工作流的 `app_version` 输入
+[发布页](https://github.com/Happy16582/Un1box-iPhone5s/releases)。CI 每次提交都会构建，工作流的 `app_version` 输入
 （默认 9.0）就是设置里显示的版本号。上游 Chestnut 版本（含桌面构建）在
 [upstream](https://github.com/blake-lucas/Chestnut/releases/latest)，v0.0.16。Un1box-iPhone5s 仍处于早期，版本之间
 可能有变化。
