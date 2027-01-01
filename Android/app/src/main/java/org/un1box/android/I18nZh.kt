@@ -251,7 +251,7 @@ internal object I18nZh {
         put("Start it now", "立即启动")
         put("Tested, slow", "已验证，较慢")
         put("Top Grossing", "收入榜")
-        put("Un1box guest", "Un1box 客户机")
+        put("Un1box-iPhone5s guest", "Un1box-iPhone5s 客户机")
         put("Unpacking · ", "正在解包 · ")
         put("front camera", "前置相机")
         put("is truncated", "已被截断")
@@ -361,7 +361,7 @@ internal object I18nZh {
         put("Required · .itbase", "必需 · .itbase")
         put("Share hitch report", "分享卡顿报告")
         put("Termination Reason", "终止原因")
-        put("Un1box preparation", "Un1box 准备")
+        put("Un1box-iPhone5s preparation", "Un1box-iPhone5s 准备")
         put("Update guest tools", "更新客户机工具")
         put("Waiting to install", "等待安装")
         put("Worker unavailable", "工作进程不可用")
@@ -375,7 +375,7 @@ internal object I18nZh {
         put("Present on a worker", "由工作线程呈现")
         put("Show in device view", "在设备视图中显示")
         put("Try adding it again", "重新添加")
-        put("Un1box downloads it", "由 Un1box 下载")
+        put("Un1box-iPhone5s downloads it", "由 Un1box-iPhone5s 下载")
         put("detailed timing off", "详细计时已关闭")
         put("iOS firmware (IPSW)", "iOS 固件（IPSW）")
         put("vCPU on a host core", "vCPU 在某个宿主核心上")
@@ -401,7 +401,7 @@ internal object I18nZh {
         put("Headphones or speaker", "耳机或扬声器")
         put("Local network", "本地网络")
         put("Let the guest reach devices on your own network, such as a NAS. Off, the proxy is the only thing it can reach.", "允许访客访问你网络中的设备，例如 NAS。关闭后它只能访问代理。")
-        put("Through Un1box's own proxy: the live web, or a dated capture of it. Off, nothing leaves the guest. Applies at once.", "通过 Un1box 自己的代理：实时网络或其某个日期的存档。关闭后访客不会有任何流量。立即生效。")
+        put("Through Un1box-iPhone5s's own proxy: the live web, or a dated capture of it. Off, nothing leaves the guest. Applies at once.", "通过 Un1box-iPhone5s 自己的代理：实时网络或其某个日期的存档。关闭后访客不会有任何流量。立即生效。")
         put("Archive date", "存档日期")
         put("The day the archive shows, as YYYY-MM-DD, from 1996 to today.", "存档显示的日期：YYYY-MM-DD，从 1996 年到今天。")
         put("YYYY-MM-DD", "YYYY-MM-DD")
@@ -449,7 +449,7 @@ internal object I18nZh {
         put("Guest worker unavailable", "客户机工作进程不可用")
         put("No guest frame available", "没有可用的客户机帧")
         put("Not made for this device", "不适用于此设备")
-        put("Not tested on Un1box yet", "尚未在 Un1box 上验证")
+        put("Not tested on Un1box-iPhone5s yet", "尚未在 Un1box-iPhone5s 上验证")
         put("Packing the iOS storage…", "正在打包 iOS 存储…")
         put("Prepared output retained", "已保留准备结果")
         put("Screen off · tap to wake", "屏幕已关闭 · 点击唤醒")
@@ -496,7 +496,7 @@ internal object I18nZh {
         put("Experimental cache selection", "实验性缓存选择")
         put("Prepare from an IPSW instead", "改为从 IPSW 准备")
         put("Start the device to install.", "启动设备后才能安装。")
-        put("Un1box finds the files in it", "Un1box 会在其中自动查找文件")
+        put("Un1box-iPhone5s finds the files in it", "Un1box-iPhone5s 会在其中自动查找文件")
         put(", and the device's boot file.", "，以及该设备的启动文件。")
         put("Couldn't load the collections", "合集加载失败")
         put("Firmware worker unavailable: ", "固件工作进程不可用：")
@@ -507,7 +507,7 @@ internal object I18nZh {
         put("the guest has named no camera", "客户机没有指定相机")
         put("warming up (sampling resumed)", "正在预热（采样已恢复）")
         put("Cannot read the selected file.", "无法读取所选文件。")
-        put("Checked on Un1box for Android.", "已在 Android 版 Un1box 上验证。")
+        put("Checked on Un1box-iPhone5s for Android.", "已在 Android 版 Un1box-iPhone5s 上验证。")
         put("Firmware worker restart failed", "固件工作进程重启失败")
         put("Guest audio format unavailable", "客户机音频格式不可用")
         put("Licenses could not be loaded: ", "许可证加载失败：")
@@ -539,7 +539,7 @@ internal object I18nZh {
         put("the guest is on the front camera", "客户机正在使用前置相机")
         put("Application Specific Information:", "应用特定信息：")
         put("Couldn't check the Legacy Store: ", "无法查询经典商店：")
-        put("Encrypted — cannot open in Un1box", "已加密 — 无法在 Un1box 中打开")
+        put("Encrypted — cannot open in Un1box-iPhone5s", "已加密 — 无法在 Un1box-iPhone5s 中打开")
         put("Invalid executable load commands.", "可执行文件的加载命令无效。")
         put("Not checked for compatibility yet", "尚未检查兼容性")
         put("Record the next app launch (30 s)", "记录下一次应用启动（30 秒）")
@@ -555,7 +555,7 @@ internal object I18nZh {
         put("A fresh firmware worker is required", "需要新的固件工作进程")
         put("Could not create a download folder.", "无法创建下载文件夹。")
         put("Couldn't check for newer versions. ", "无法检查新版本。")
-        put("Keep Un1box open until it finishes.", "请保持 Un1box 打开，直到完成。")
+        put("Keep Un1box-iPhone5s open until it finishes.", "请保持 Un1box-iPhone5s 打开，直到完成。")
         put("This app has no catalog identifier.", "该应用没有目录标识。")
         put("skipped (a newer frame replaced it)", "已跳过（被更新的帧替换）")
         put("——— iOS system log, last launch ———", "——— iOS 系统日志，上次启动 ———")
@@ -631,19 +631,19 @@ internal object I18nZh {
         put("No active guest session; touch was not admitted", "没有活动的客户机会话，触摸未被接受")
         put("Nobody has tried these yet. They may not start.", "还没有人试过这些版本，它们可能无法启动。")
         put("The IPA uses an unsupported compression method.", "IPA 使用了不支持的压缩方式。")
-        put("Your device is prepared. Open Un1box to add it.", "设备已准备完成。打开 Un1box 添加它。")
+        put("Your device is prepared. Open Un1box-iPhone5s to add it.", "设备已准备完成。打开 Un1box-iPhone5s 添加它。")
         put("Include apps that won't run to see every result.", "包含无法运行的应用以查看全部结果。")
         put("Legacy Store returned a different archived copy.", "经典商店返回了不同的归档副本。")
         put("Legacy Store sent an unreadable collection list.", "经典商店返回了无法解析的合集列表。")
         put("This IPA needs an unsupported executable format.", "该 IPA 需要不受支持的可执行格式。")
         put("This app needs a newer processor than the guest.", "该应用需要的处理器比客户机更新。")
-        put("Un1box is still starting; try again in a moment.", "Un1box 仍在启动，请稍后再试。")
-        put("Un1box needs Apple's stock IPSW for this version", "此版本需要 Apple 原版 IPSW")
+        put("Un1box-iPhone5s is still starting; try again in a moment.", "Un1box-iPhone5s 仍在启动，请稍后再试。")
+        put("Un1box-iPhone5s needs Apple's stock IPSW for this version", "此版本需要 Apple 原版 IPSW")
         put("Legacy Store sent unreadable version information.", "经典商店返回了无法解析的版本信息。")
         put("The IPA contains a symbolic link outside its app.", "IPA 含有指向应用之外的符号链接。")
         put("The prepared device is kept; try adding it again.", "已准备的设备仍然保留，请重新添加。")
         put("This app is not made for the guest device family.", "该应用不是为客户机机型制作的。")
-        put("Un1box needs Apple's stock IPSW for this version.", "此版本需要 Apple 原版 IPSW。")
+        put("Un1box-iPhone5s needs Apple's stock IPSW for this version.", "此版本需要 Apple 原版 IPSW。")
         put("Camera unavailable: Android has no camera service.", "摄像头不可用：Android 没有相机服务。")
         put("Guest app services are not included in this build.", "此版本不包含客户机应用服务。")
         put("The app has invalid bundle or executable metadata.", "应用的 bundle 或可执行元信息无效。")
@@ -654,11 +654,11 @@ internal object I18nZh {
         put("Not shut down cleanly; it recovers at the next start", "未正常关机；下次启动时会恢复")
         put("Stop the running device to switch to or add another.", "停止正在运行的设备后才能切换或新增。")
         put("The apps on a device are read from it while it runs.", "设备上的应用在运行时才会被读取。")
-        put("This build of Un1box has no device preparation tools", "此版本的 Un1box 不包含设备准备工具")
+        put("This build of Un1box-iPhone5s has no device preparation tools", "此版本的 Un1box-iPhone5s 不包含设备准备工具")
         put("Touch trace selection requires a fresh unused worker", "触摸轨迹选择需要新的、未使用过的工作线程")
         put("Preparing a device; return to view progress or cancel", "正在准备设备；返回可查看进度或取消")
         put("This IPA does not contain a supported ARM executable.", "该 IPA 不含受支持的 ARM 可执行文件。")
-        put("Un1box sets up a device for you, right on this phone:", "Un1box 就在这台手机上为你准备好一台设备：")
+        put("Un1box-iPhone5s sets up a device for you, right on this phone:", "Un1box-iPhone5s 就在这台手机上为你准备好一台设备：")
         put("Camera unavailable: this phone reports no back camera.", "摄像头不可用：本机没有后置摄像头。")
         put("Reading a device's apps is not included in this build.", "此版本不包含读取设备应用的功能。")
         put("The first start takes longer while iOS sets itself up.", "首次启动会慢一些，iOS 需要自我配置。")
@@ -691,40 +691,40 @@ internal object I18nZh {
         put("Microphone unavailable: this phone refused 44.1 kHz mono capture.", "麦克风不可用：本机拒绝了 44.1 kHz 单声道采集。")
         put("This copy is encrypted or has not been classified as installable.", "该副本已加密，或尚未判定为可安装。")
         put("This worker is disposing; vCPU accounting requires a fresh worker", "该工作线程正在结束；vCPU 统计需要新的工作线程")
-        put("Tested versions are checked on Un1box; the others are yours to try.", "已验证版本都在 Un1box 上测过，其余的可自行尝试。")
+        put("Tested versions are checked on Un1box-iPhone5s; the others are yours to try.", "已验证版本都在 Un1box-iPhone5s 上测过，其余的可自行尝试。")
         put("The guest was busy for the whole frame: more guest work than usual.", "整帧客户机都在忙：比平常做了更多工作。")
         put("Without the microphone permission the emulated device has no input.", "没有麦克风权限时，模拟设备就没有输入。")
         put("This worker is disposing; recovery and Start require a fresh worker.", "该工作线程正在结束；恢复与启动需要新的工作线程。")
         put("Camera unavailable: this phone offers no YUV size the device can use.", "摄像头不可用：本机没有设备可用的 YUV 尺寸。")
         put("Capture engine timing for the app on screen, for tools/perf/profile.py", "为当前屏幕上的应用采集引擎计时数据，供 tools/perf/profile.py 使用")
-        put("This device needs no boot file. Un1box's guest tools are added for you.", "此设备不需要启动文件，Un1box 会自动加入客户机工具。")
+        put("This device needs no boot file. Un1box-iPhone5s's guest tools are added for you.", "此设备不需要启动文件，Un1box-iPhone5s 会自动加入客户机工具。")
         put("Apps you install from the Legacy Store or from an IPA file show up here.", "从经典商店或 IPA 文件安装的应用会显示在这里。")
         put("Required for iPod touch 1G and 2G, and the original iPhone · bootrom.bin", "iPod touch 1G/2G 与初代 iPhone 必需 · bootrom.bin")
         put("iOS comes from Apple, or the Internet Archive when Apple no longer has it", "iOS 来自 Apple；Apple 已下架的则来自 Internet Archive")
-        put("As on the real device; Un1box emulates it, so speed depends on your phone.", "与真机相同；由 Un1box 模拟，因此速度取决于你的手机。")
+        put("As on the real device; Un1box-iPhone5s emulates it, so speed depends on your phone.", "与真机相同；由 Un1box-iPhone5s 模拟，因此速度取决于你的手机。")
         put("Cancel preparation and wait for a terminal result before closing the worker", "先取消准备并等待最终结果，再关闭工作进程")
         put("Guest start request was lost; select Start or Recover retained state again.", "启动请求丢失了；请再次点「开始」或「恢复保留的状态」。")
         put("Without the boot file this device will not start; you can still add it now.", "没有启动文件，此设备无法启动；现在仍可添加。")
         put("64 KB, part of the chip rather than the IPSW. The same for every iOS version.", "64 KB，属于芯片而非 IPSW，各 iOS 版本都相同。")
         put("The emulator stopped. The device's data is kept; press Start to run it again.", "模拟器已停止。设备数据已保留，点「开始」可再次运行。")
-        put("Un1box needs Apple's stock IPSW for this version, and the device's boot file.", "此版本需要 Apple 原版 IPSW，以及设备的启动文件。")
-        put("Checked on Un1box for Android, but slower than the iPod touch 2G on iOS 3.1.3.", "已在 Android 版 Un1box 上验证，但比 iPod touch 2G + iOS 3.1.3 慢。")
+        put("Un1box-iPhone5s needs Apple's stock IPSW for this version, and the device's boot file.", "此版本需要 Apple 原版 IPSW，以及设备的启动文件。")
+        put("Checked on Un1box-iPhone5s for Android, but slower than the iPod touch 2G on iOS 3.1.3.", "已在 Android 版 Un1box-iPhone5s 上验证，但比 iPod touch 2G + iOS 3.1.3 慢。")
         put("Its apps, settings and data are removed from this phone. This can't be undone.", "它的应用、设置和数据会从这台手机上删除，且无法撤销。")
-        put("Starts in Light Touch for Mac's checks; not yet checked on Un1box for Android.", "在 Light Touch for Mac 的检查中可启动；尚未在 Android 版 Un1box 上验证。")
+        put("Starts in Light Touch for Mac's checks; not yet checked on Un1box-iPhone5s for Android.", "在 Light Touch for Mac 的检查中可启动；尚未在 Android 版 Un1box-iPhone5s 上验证。")
         put("This worker is disposing; experimental cache selection requires a fresh worker", "该工作线程正在结束；实验性缓存选择需要新的工作线程")
         put("Start and recovery require a fresh unused guest worker. Stop this worker first.", "启动与恢复需要新的、未使用过的客户机工作线程。请先停止当前工作线程。")
         put("This device also needs its boot file; add it from Settings after it is created.", "此设备还需要启动文件；创建完成后可在设置中添加。")
         put("Recording the system log for 30 seconds. Open the app now and wait for it to quit.", "正在记录 30 秒系统日志。现在打开应用，等它自己退出。")
-        put("Choose a device and iOS version; Un1box downloads Apple's firmware and builds it here", "选择设备和 iOS 版本；Un1box 下载 Apple 固件并在此构建")
+        put("Choose a device and iOS version; Un1box-iPhone5s downloads Apple's firmware and builds it here", "选择设备和 iOS 版本；Un1box-iPhone5s 下载 Apple 固件并在此构建")
         put("Space iOS frees is not given back to your phone yet, so a device's changes only grow.", "iOS 释放的空间暂时不会归还手机，因此设备的改动只会持续增长。")
         put("iOS rejected the app's code signature and closed it. This is not an emulation problem.", "iOS 拒绝了应用的代码签名并将其关闭。这不是模拟导致的问题。")
         put("Off, they set your phone's volume as usual; the device's own volume buttons are on screen", "关闭时音量键照常调手机音量；设备自身的音量键在屏幕上")
         put("A button that pauses iOS and opens the frame inspector, to pick apart a hitch you just saw", "一个暂停 iOS 并打开帧检查器的按钮，用来分析刚看到的卡顿")
-        put("Camera off: Un1box has no camera permission. Turn the switch off and on again to grant it.", "摄像头已关闭：Un1box 没有相机权限。把开关关掉再打开即可授权。")
+        put("Camera off: Un1box-iPhone5s has no camera permission. Turn the switch off and on again to grant it.", "摄像头已关闭：Un1box-iPhone5s 没有相机权限。把开关关掉再打开即可授权。")
         put("The emulator stopped unexpectedly. The device's data is kept; press Start to run it again.", "模拟器意外停止。设备数据已保留，点「开始」可再次运行。")
         put("Detailed timing: on (selection.tsv has the per-frame breakdown, events.tsv the raw records)", "详细计时：开（selection.tsv 是逐帧明细，events.tsv 是原始记录）")
         put("The vCPU was runnable but often off-CPU: the phone scheduled other work or slowed the core.", "vCPU 可运行但常常不在 CPU 上：手机调度了其他工作，或降低了核心频率。")
-        put("Un1box can't build this version on a phone yet. Prepare it on a computer, then add it here.", "Un1box 还无法在手机上构建这个版本。请先在电脑上准备好，再添加到这里。")
+        put("Un1box-iPhone5s can't build this version on a phone yet. Prepare it on a computer, then add it here.", "Un1box-iPhone5s 还无法在手机上构建这个版本。请先在电脑上准备好，再添加到这里。")
         put("Search the archive of classic iOS apps. Versions that run on this device are picked for you.", "在经典 iOS 应用归档中搜索，会自动挑出可在此设备上运行的版本。")
         put("Save & Stop keeps everything as it is, open apps included, and picks up right here next time.", "「保存并停止」会原样保留一切（包括已打开的应用），下次从这里继续。")
         put("The guest has not drawn enough frames to inspect. Resume, play for a few seconds and try again.", "客户机绘制的帧还不够，无法检查。继续运行几秒后再试。")
@@ -732,14 +732,14 @@ internal object I18nZh {
         put("Downloads come from Apple's servers when ipsw.me lists them, otherwise from the Internet Archive.", "ipsw.me 有记录时从 Apple 服务器下载，否则从 Internet Archive 下载。")
         put("The Legacy Store doesn't have this app, so there is no page for it and no newer version to offer.", "经典商店没有这个应用，因此没有对应页面，也没有可提供的新版本。")
         put("Hand-picked by the archive. Whether a version runs on this device is checked when you open an app.", "由归档精选。某个版本能否在此设备运行，会在打开应用时检查。")
-        put("Microphone off: Un1box has no microphone permission. Turn the switch off and on again to grant it.", "麦克风已关闭：Un1box 没有麦克风权限。把开关关掉再打开即可授权。")
+        put("Microphone off: Un1box-iPhone5s has no microphone permission. Turn the switch off and on again to grant it.", "麦克风已关闭：Un1box-iPhone5s 没有麦克风权限。把开关关掉再打开即可授权。")
         put("iOS shuts down like holding the power button: apps close and the device turns off. Your apps and data are kept.", "iOS 会像长按电源键那样关机：应用关闭、设备断电，应用与数据都会保留。")
         put("iOS closed the app because it took too long to start. The emulator was too slow; the app itself is probably fine.", "iOS 因应用启动耗时过长而将其关闭。模拟器速度太慢，应用本身大概率没有问题。")
-        put("Could not reach Legacy Store. Check your connection, and that Un1box is allowed network access in Android's app settings.", "无法连接经典商店。请检查网络，并确认 Android 应用设置中允许 Un1box 联网。")
+        put("Could not reach Legacy Store. Check your connection, and that Un1box-iPhone5s is allowed network access in Android's app settings.", "无法连接经典商店。请检查网络，并确认 Android 应用设置中允许 Un1box-iPhone5s 联网。")
         put("Stereo sound, as through the headphone jack; off plays through the device's speaker. Applies the next time the device starts", "立体声，如同通过耳机插孔输出；关闭则从设备扬声器播放。下次启动设备时生效")
         put("There is no crash report, so the app didn't crash. Either iOS closed it (for example, to free memory) or it is still running.", "没有崩溃报告，说明应用并没有崩溃。可能是 iOS 关闭了它（例如为释放内存），或者它仍在运行。")
         put("Records each frame's guest CPU, GL and lock time so the overlay and inspector can explain slow frames. Costs about 6% speed while on.", "记录每帧的客户机 CPU、GL 与锁时间，让浮层和检查器能解释慢帧。开启时约损失 6% 速度。")
-        put("iOS pauses while Un1box is in the background, unless apps are installing. On, it carries on when you come back; off, it waits for you to tap Resume", "Un1box 进入后台时 iOS 会暂停（正在安装应用除外）。开启则回来后自动继续；关闭则等你点「继续」")
+        put("iOS pauses while Un1box-iPhone5s is in the background, unless apps are installing. On, it carries on when you come back; off, it waits for you to tap Resume", "Un1box-iPhone5s 进入后台时 iOS 会暂停（正在安装应用除外）。开启则回来后自动继续；关闭则等你点「继续」")
         put("On a Mac, Light Touch for Mac's firmwarekit tool prepares it and packs it into an .itbase folder. Copy that folder to this phone, then choose it here:", "在 Mac 上，用 Light Touch for Mac 的 firmwarekit 工具准备并打包成 .itbase 文件夹。把这个文件夹复制到手机，然后在这里选择它：")
         put("Native GLES runs the guest on Android's own GPU driver. ANGLE runs it on the translator this build carries: it can help or hurt, and it applies on the next fresh guest start.", "原生 GLES 使用 Android 自带的 GPU 驱动；ANGLE 使用本构建内置的转换层，可能提速也可能降速，下次全新启动客户机时生效。")
         put("This build carries no bundled ANGLE provider, so Android's GPU driver is the only choice.", "本构建未内置 ANGLE 提供者，因此只能使用 Android 的 GPU 驱动。")
@@ -747,7 +747,7 @@ internal object I18nZh {
         put("Skips large emulator-code cleanups after app changes. Uses more RAM and may slightly lower steady-state game speed; applies after restarting the emulated iPhone.", "应用切换后跳过大规模的模拟器代码清理。更占内存，稳态游戏速度可能略降；重启模拟设备后生效。")
         put("Turn on Detailed frame timing in Settings › Diagnostics to see where each frame's time went: guest CPU, GL and lock waits. It costs a few percent of speed while on.", "在设置 › 诊断中开启「详细帧计时」，即可看到每帧时间去向：客户机 CPU、GL 与锁等待。开启时会损失几个百分点的速度。")
         put("The frame copy into the guest's surface runs on a worker thread. Off copies it on the CPU instead, which can be steadier when the guest is waiting most of its frame anyway. Applies at the next guest start.", "把帧复制到客户机表面由工作线程完成。关闭则改在 CPU 上复制，当客户机本来大半帧都在等待时可能更稳。下次启动客户机时生效。")
-        put("The emulator's log shows glMapBuffer had no device memory to hand back: the app created the buffer with a NULL data pointer, so the emulator returned 0. That is a gap in Un1box's graphics support, not an app-version mismatch.", "模拟器日志显示 glMapBuffer 没有设备内存可分配：应用创建缓冲区时传了 NULL 数据指针，模拟器因此返回 0。这是 Un1box 图形支持上的缺口，不是应用版本不匹配。")
+        put("The emulator's log shows glMapBuffer had no device memory to hand back: the app created the buffer with a NULL data pointer, so the emulator returned 0. That is a gap in Un1box-iPhone5s's graphics support, not an app-version mismatch.", "模拟器日志显示 glMapBuffer 没有设备内存可分配：应用创建缓冲区时传了 NULL 数据指针，模拟器因此返回 0。这是 Un1box-iPhone5s 图形支持上的缺口，不是应用版本不匹配。")
         put("This phone's microphone becomes the device's input, for Voice Memos, Shazam and anything else that records; iOS asks inside the device the first time an app records. Android asks for the microphone permission when you turn this on. Applies the next time the device starts", "把本机麦克风作为设备的输入，供语音备忘录、Shazam 等录音应用使用；应用首次录音时 iOS 会在设备内询问。打开此选项时 Android 会请求麦克风权限。下次启动设备时生效")
         put("The frame block models a transfer's full hardware span (3 ms for a full screen), which the guest waits for as emulated time. Off ends a transfer when its pixels are written, which takes that span out of every frame the display pipeline shows. Applies at the next guest start.", "帧块按传输的完整硬件耗时建模（满屏约 3 毫秒），客户机以模拟时间等待这段耗时。关闭则在像素写完时结束传输，从而把这段耗时从显示管线呈现的每一帧中移除。下次启动客户机时生效。")
         put("With headphones, iOS plays games and music in stereo, unchanged.\n\nOn the speaker, iOS reshapes the sound for the device's small built-in speaker: mono, with the bass cut and a limiter to protect it. That processing runs on the emulated CPU, so games run a little slower, and the sound is closer to an old iPod's speaker than to your phone's.\n\nHeadphones also turn off the speaker's protection limiter. Some games count on it to keep loud sounds in check and can sound distorted without it; if a game crackles or clips, switch this off and restart the device.", "插入耳机时，iOS 以立体声播放游戏和音乐，不做任何处理。\n\n用扬声器时，iOS 会为设备小巧的内置喇叭重新塑形声音：单声道、削减低频，并加上限幅器保护喇叭。这段处理跑在模拟 CPU 上，所以游戏会稍慢；声音也更接近老 iPod 的喇叭，而不是你手机的。\n\n耳机还会关掉扬声器的保护限幅器。有些游戏靠它压制过响的声音，关掉后可能听起来失真；若某款游戏有爆音或削波，就关掉这个选项并重启设备。")
@@ -945,7 +945,7 @@ internal object I18nZh {
         put("Use anyway", "仍然使用")
         put("Boot ROM", "Boot ROM")
         put("64 KB · downloaded for you", "64 KB · 为你自动下载")
-        put("You can leave Un1box while it works.", "处理期间你可以离开 Un1box。")
+        put("You can leave Un1box-iPhone5s while it works.", "处理期间你可以离开 Un1box-iPhone5s。")
         put("Downloading, then preparing…", "正在下载，随后开始准备…")
         put("Use my own file", "使用我自己的文件")
         put("Save logs", "保存日志")
@@ -970,12 +970,12 @@ internal object I18nZh {
         put("Importing", "正在导入")
         put("Finishing up", "即将完成")
         // Firmware / Services / MainActivity / Exit diagnosis
-        put("Works on Un1box, but runs much slower than the other devices for now.", "可在 Un1box 上运行，但目前速度比其他设备慢得多。")
+        put("Works on Un1box-iPhone5s, but runs much slower than the other devices for now.", "可在 Un1box-iPhone5s 上运行，但目前速度比其他设备慢得多。")
         put("Device setup", "设备配置")
         put("Tap to see its progress.", "点按查看进度。")
-        put("Open Un1box to add it.", "打开 Un1box 即可添加。")
+        put("Open Un1box-iPhone5s to add it.", "打开 Un1box-iPhone5s 即可添加。")
         put("Couldn't prepare the device", "无法准备设备")
-        put("Open Un1box to see why.", "打开 Un1box 查看原因。")
+        put("Open Un1box-iPhone5s to see why.", "打开 Un1box-iPhone5s 查看原因。")
         put(", jailbroken", "，已越狱")
         put(", with a boot ROM", "，含 boot ROM")
         put(", used anyway (not the version's own IPSW)", "，仍强行使用（非该版本专用 IPSW）")
@@ -993,9 +993,9 @@ internal object I18nZh {
         put("Running. Tap to go back to it.", "正在运行。点按返回设备。")
         put("That file is empty.", "该文件为空。")
         put("That file isn't an IPSW.", "该文件不是 IPSW。")
-        put("Un1box can't read that file.", "Un1box 无法读取该文件。")
+        put("Un1box-iPhone5s can't read that file.", "Un1box-iPhone5s 无法读取该文件。")
         put("Checking what it is…", "正在识别文件…")
-        put("Couldn't save the logs: Un1box was closed while the save dialog was open. Try Export logs again.", "未能保存日志：保存对话框打开期间 Un1box 被关闭。请重试「导出日志」。")
+        put("Couldn't save the logs: Un1box-iPhone5s was closed while the save dialog was open. Try Export logs again.", "未能保存日志：保存对话框打开期间 Un1box-iPhone5s 被关闭。请重试「导出日志」。")
         put("the file couldn't be opened", "无法打开该文件")
         put("Logs saved", "日志已保存")
         put("Log export failed", "日志导出失败")
@@ -1109,7 +1109,7 @@ internal object I18nZh {
         Regex("^Preparation of (.+) cancelled\$") to "已取消准备 \$1",
         Regex("^Preparation of (.+) failed: (.+)\$") to "准备 \$1 失败：\$2",
         Regex("^Preparation of (.+) started\$") to "已开始准备 \$1",
-        Regex("^Un1box couldn't prepare this IPSW, so it may not support it\\. \\((.+)\\)\$") to "Un1box 无法准备此 IPSW，可能尚未支持该版本。（\$1）",
+        Regex("^Un1box-iPhone5s couldn't prepare this IPSW, so it may not support it\\. \\((.+)\\)\$") to "Un1box-iPhone5s 无法准备此 IPSW，可能尚未支持该版本。（\$1）",
         Regex("^Vibration: the guest's motor started \\(buzz (.+), motor pulses (.+)\\)\$") to "振动：客户机马达已启动（振动 \$1 次，脉冲 \$2 次）",
         Regex("^Microphone closed: (.+) frames pushed, (.+) dropped, guest port at (.+) Hz\$") to "麦克风已关闭：已推送 \$1 帧，丢弃 \$2 帧，客户机采样率 \$3 Hz",
         Regex("^phone recorder running · ([^·]+) · (.+)\$") to "手机录音运行中 · \$1 · \$2",
@@ -1117,11 +1117,11 @@ internal object I18nZh {
         Regex("^Android says: (.+) \\(status (.+)\\)(.+)\$") to "Android 返回：\$1（状态 \$2）\$3",
         Regex("^Android says: (.+)\$") to "Android 返回：\$1",
         Regex("^signal (.+)\$") to "信号 \$1",
-        Regex("^Preparing runs on this phone, takes (.+) and needs about (.+) free\\. Un1box's guest tools are added for you\\.\$") to "准备过程在本机进行，耗时 \$1，需要约 \$2 可用空间。Un1box 会自动加入客户机工具。",
+        Regex("^Preparing runs on this phone, takes (.+) and needs about (.+) free\\. Un1box-iPhone5s's guest tools are added for you\\.\$") to "准备过程在本机进行，耗时 \$1，需要约 \$2 可用空间。Un1box-iPhone5s 会自动加入客户机工具。",
         Regex("^The app needs (.+), which (.+) doesn't have\\. It was built for a newer iOS than (.+)\\.\$") to "应用需要 \$1，但 \$2 中没有它。该应用是为比 \$3 更新的 iOS 构建的。",
         Regex("^The app crashed inside (.+), part of iOS\\. The emulation is the likely cause, not the app\\.\$") to "应用崩溃于 \$1（iOS 的组成部分）。最可能的原因是模拟本身，而不是应用。",
-        Regex("^The app crashed in its own code \\((.+)\\)\\. The emulation can still be the cause if the app relied on something Un1box doesn't support yet\\.\$") to "应用崩溃于它自己的代码（\$1）。如果应用依赖了 Un1box 尚未支持的功能，模拟仍可能是原因。",
-        Regex("^The emulator's log shows the app called (.+) \\(id (\\d+)\\), a graphics function Un1box doesn't support yet, and got 0 back\\. If the app crashed right after, that is the likely cause\\.\$") to "模拟器日志显示应用调用了 \$1（id \$2），这是 Un1box 尚未支持的图形函数，返回值为 0。如果应用随后立即崩溃，这很可能就是原因。",
+        Regex("^The app crashed in its own code \\((.+)\\)\\. The emulation can still be the cause if the app relied on something Un1box-iPhone5s doesn't support yet\\.\$") to "应用崩溃于它自己的代码（\$1）。如果应用依赖了 Un1box-iPhone5s 尚未支持的功能，模拟仍可能是原因。",
+        Regex("^The emulator's log shows the app called (.+) \\(id (\\d+)\\), a graphics function Un1box-iPhone5s doesn't support yet, and got 0 back\\. If the app crashed right after, that is the likely cause\\.\$") to "模拟器日志显示应用调用了 \$1（id \$2），这是 Un1box-iPhone5s 尚未支持的图形函数，返回值为 0。如果应用随后立即崩溃，这很可能就是原因。",
         Regex("^Found (.+) in (.+)\$") to "在 \$2 中找到 \$1",
         Regex("^(\\S+) s selected\$") to "已选择 \$1 秒",
         Regex("^firmwarekit (.+) failed \\(exit (\\d+)\\)\$") to "firmwarekit \$1 失败（退出码 \$2）",
@@ -1148,7 +1148,7 @@ internal object I18nZh {
         Regex("^Guest start failed: (.+)\\. Writable state and private diagnostics retained\\.\$") to "启动客户机失败：\$1。可写状态与私有诊断信息已保留。",
         Regex("^Couldn't record the system log \\((.+)\\)\\.") to "记录系统日志失败（\$1）。",
         Regex("^(.+) \\((.+)\\)\\. It is the same for every iOS version\\.\$") to "\$1（\$2）。各 iOS 版本都相同。",
-        Regex("^(.+) graphics provider unavailable: (.+)\\. Restart Un1box to reset the graphics driver\\.\$") to "\$1 图形提供者不可用：\$2。重启 Un1box 以重置图形驱动。",
+        Regex("^(.+) graphics provider unavailable: (.+)\\. Restart Un1box-iPhone5s to reset the graphics driver\\.\$") to "\$1 图形提供者不可用：\$2。重启 Un1box-iPhone5s 以重置图形驱动。",
         Regex("^Download failed: (.+)\$") to "下载失败：\$1",
         Regex("^build (.+)\$") to "构建 \$1",
         Regex("^(\\d+) version\$") to "\$1 个版本",
@@ -1157,7 +1157,7 @@ internal object I18nZh {
         Regex("^Options for (.+)\$") to "\$1 的选项",
         Regex("^Added (.+); stop the running device to switch to it\$") to "已添加 \$1；停止正在运行的设备后可切换过去",
         Regex("^Added the device, but could not name it \\\"(.+)\\\": (.+)\$") to "已添加设备，但无法命名为「\$1」：\$2",
-        Regex("^Added the device, but could not add Un1box's guest tools: (.+)\$") to "已添加设备，但无法加入 Un1box 的客户机工具：\$1",
+        Regex("^Added the device, but could not add Un1box-iPhone5s's guest tools: (.+)\$") to "已添加设备，但无法加入 Un1box-iPhone5s 的客户机工具：\$1",
         Regex("^Added the device, but could not finish setting it up: (.+)\$") to "已添加设备，但未能完成配置：\$1",
         Regex("^Installed (.+) apps\$") to "已安装 \$1 个应用",
         Regex("^Couldn't install (.+) apps\$") to "\$1 个应用安装失败",
@@ -1198,7 +1198,7 @@ internal object I18nZh {
         Regex("^Could not download iOS (.+) \\((.+)\\)\$") to "无法下载 iOS \$1（\$2）",
         Regex("^Could not download the boot file: (.+)\$") to "无法下载启动文件：\$1",
         Regex("^Looking up (.+)\$") to "正在查询 \$1",
-        Regex("^This takes (.+)\\. You can leave Un1box; preparation continues in the background\\.\$") to "约需\$1。你可以离开 Un1box，准备会在后台继续。",
+        Regex("^This takes (.+)\\. You can leave Un1box-iPhone5s; preparation continues in the background\\.\$") to "约需\$1。你可以离开 Un1box-iPhone5s，准备会在后台继续。",
         Regex("^Released (.+)\$") to "发布于 \$1",
         Regex("^It could not be added as a device: (.+)\$") to "无法将其作为设备添加：\$1",
         Regex("^Frame times · (.+) frames\$") to "帧时间 · \$1 帧",
