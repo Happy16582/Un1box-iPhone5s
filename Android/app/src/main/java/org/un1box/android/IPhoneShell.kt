@@ -547,7 +547,7 @@ internal class DeviceShell(skin: DeviceSkin, private val hw: DeviceHardware) {
                 optics.lens(this, -22.2f, -50.2f, 2.95f, pose, .105f)
                 optics.flash(this, -16.1f, -50.2f, 1.77f, pose)
             }
-            DeviceHardware.PHONE_5 -> {
+            DeviceHardware.PHONE_5, DeviceHardware.PHONE_5S -> {
                 finish(pose, w, h, body, false)
                 val band = h - 10.1f
                 for (side in intArrayOf(-1, 1)) {
