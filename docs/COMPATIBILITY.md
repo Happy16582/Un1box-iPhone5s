@@ -1,11 +1,15 @@
 # Compatibility runs
 
-Which devices and iOS versions start on Un1box, and how far they get. [`tools/compat/compat.py`](../tools/compat/compat.py)
+Which devices and iOS versions start on Un1box-iPhone5s, and how far they get. [`tools/compat/compat.py`](../tools/compat/compat.py)
 boots a fresh device for one catalog firmware (`n81ap-10B500` and so on), presses Home once iOS has had
 time to start, asks the guest tools which app is in front, shuts down, and records how far it got. It runs
 the same way on headless Linux and on an Android phone; Linux is the fast loop, the phone confirms.
 
-## iPhone 5s status\n\nThe Android device renderer now has an iPhone 5s chassis profile for both board identifiers (`n51ap` and `n53ap`), including its 4-inch 640 × 1136 panel geometry, A7/M7 hardware facts, Lightning connector, and dual-emitter True Tone flash. This is a **hardware-appearance profile only**, not guest support. The pinned QEMU iOS engine revision has no `n51ap`/`n53ap` machine or device-info entry, and this repository has no validated A7/S5L8960 board model, boot route, firmware preparation recipe, or compatibility result. The A7 is a 64-bit platform; reusing the iPhone 5 A6 or iPhone 4 A4 machine would be incorrect. Therefore iPhone 5s firmware is intentionally not advertised as preparable or bootable, and no iPhone 5s firmware is marked Tested.\n\n## Levels
+## iPhone 5s status
+
+The Android device renderer now has an iPhone 5s chassis profile for both board identifiers (`n51ap` and `n53ap`), including its 4-inch 640 × 1136 panel geometry, A7/M7 hardware facts, Lightning connector, and dual-emitter True Tone flash. This is a **hardware-appearance profile only**, not guest support. The pinned QEMU iOS engine revision has no `n51ap`/`n53ap` machine or device-info entry, and this repository has no validated A7/S5L8960 board model, boot route, firmware preparation recipe, or compatibility result. The A7 is a 64-bit platform; reusing the iPhone 5 A6 or iPhone 4 A4 machine would be incorrect. Therefore iPhone 5s firmware is intentionally not advertised as preparable or bootable, and no iPhone 5s firmware is marked Tested.
+
+## Levels
 
 Each level needs the ones before it.
 
@@ -13,7 +17,7 @@ Each level needs the ones before it.
 | --- | --- |
 | `admitted` | the engine accepted the prepared base and started |
 | `lit` | the guest drew its first lit frame (iBoot or the kernel got as far as the display) |
-| `tools` | Un1box's guest tools loaded (`guest package … judged good` in the engine log) |
+| `tools` | Un1box-iPhone5s's guest tools loaded (`guest package … judged good` in the engine log) |
 | `ui` | an app is in front: SpringBoard, or Setup on a base that was not set up (Android: the guest screen is lit and not just the Apple logo) |
 | `clean` | iOS shut down cleanly when asked |
 
