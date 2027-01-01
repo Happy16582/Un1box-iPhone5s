@@ -201,6 +201,9 @@ internal fun SettingsScreen(host: GuestHost, onBack: () -> Unit) {
                         context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/KlugKlugTG/Un1box")))
                     }
                     ActionRow(LtIcons.File, "Open source licenses", null, tag = "open_licenses") { host.openLicenses() }
+                    Text("版权归 KlugKlugTG 所有", style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 12.dp))
                 }
                 Spacer(Modifier.height(28.dp))
             }
