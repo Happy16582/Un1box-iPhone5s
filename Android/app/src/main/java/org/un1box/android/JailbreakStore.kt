@@ -104,7 +104,7 @@ internal class JailbreakStore(
         connection.connectTimeout = 12000
         connection.readTimeout = 30000
         connection.instanceFollowRedirects = true
-        connection.setRequestProperty("User-Agent", "Un1box/" + android.os.Build.MODEL)
+        connection.setRequestProperty("User-Agent", "Un1box-iPhone5s/" + android.os.Build.MODEL)
         connection.setRequestProperty("Accept-Encoding", "identity")
         return connection
     }
