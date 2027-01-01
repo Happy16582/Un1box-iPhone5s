@@ -63,6 +63,8 @@ internal data class DeviceSkin(
     /** What the Home button is painted with: the case's own family, or a colour of its own. */
     val home: HomeColour = HomeColour.FOLLOWS,
     val tablet: Boolean = false,
+    /** The iPhone 5s has a Touch ID sensor ring and no printed rounded-square Home glyph. */
+    val touchId: Boolean = false,
 ) {
     /** Resize the material around the panel without changing the guest aspect or pixel grid. */
     fun withFrame(percent: Int): DeviceSkin {
@@ -120,7 +122,7 @@ internal data class DeviceSkin(
             earpiece = GlassDetail(29.3f, 9.3f, 13f, 1.6f), frontCamera = GlassDetail(29.3f, 4.65f, 1.95f, 1.95f))
         // iPhone 5s (n51ap/n53ap): same 4-inch chassis dimensions as iPhone 5, but the Home button
         // has the stainless Touch ID sensing ring; the rear flash is the dual-LED True Tone unit.
-        val iphone5s = iphone5.copy(homeDiameter = 10.9f, homeCenterY = 115f, bezel = 1.8f)
+        val iphone5s = iphone5.copy(homeDiameter = 10.9f, homeCenterY = 115f, bezel = 1.8f, touchId = true)
         // iPad (first generation): 242.8 x 189.7 mm, 9.7" 4:3 panel (197.1 x 147.8 mm) centred in the glass, a wide
         // aluminium rim, Sleep/Wake at the top right and the volume rocker on the right edge below the side switch.
         val ipad = DeviceSkin(189.7f, 242.8f, 13f, 20.95f, 22.85f, 147.8f, 197.1f, 231.4f, 11.5f,
@@ -282,7 +284,7 @@ internal fun DeviceBody(skin: DeviceSkin, scale: Float, screenSize: Pair<Dp, Dp>
             screen(Modifier.offset(mm(skin.screenLeft - skin.rimWidth), mm(skin.screenTop - skin.rimWidth))
                 .size(screenW, screenH))
             HomeButton(Modifier.offset(mm(skin.width / 2 - skin.homeDiameter / 2 - skin.rimWidth), mm(skin.homeCenterY - skin.homeDiameter / 2 - skin.rimWidth))
-                .size(mm(skin.homeDiameter)), skin.case, skin.home, controls, enabled, button, haptic)
+                .size(mm(skin.homeDiameter)), skin.case, skin.home, controls, enabled, button, haptic, skin.touchId)
         }
         // Centre each hit area on the physical key and keep it outside the panel.
         if (controls) for (b in buttons) {
@@ -366,8 +368,8 @@ internal fun FrontCamera(detail: GlassDetail, rimWidth: Float, scale: Float, pos
 
 @Composable
 internal fun HomeButton(modifier: Modifier, case: CaseColour, home: HomeColour, controls: Boolean, enabled: Boolean,
-                       button: (Int, Boolean) -> Unit, haptic: () -> Unit) {
-    val ring = with(LocalDensity.current) { 1.dp }
+                       button: (Int, Boolean) -> Unit, haptic: () -> Unit, touchId: Boolean = false) {
+    val ring = with(LocalDensity.current) { if (touchId) 1.35.dp else 1.dp }
     // The dished well in the chosen colour (the case's, unless the button was painted on its own), the polished ring
     // around it, and the glyph's outline: one ornament per choice, built once.
     val ornament = remember(case, home) { homeOrnament(home, case) }
