@@ -82,7 +82,7 @@ acceptance. The first UI deliberately preserves an existing device rather than
 replacing its state.
 
 PNG screenshots use the actual copied guest frame, retain a private copy in
-`files/screenshots/`, and publish to MediaStore Pictures/Un1box without broad
+`files/screenshots/`, and publish to MediaStore Pictures/Un1box-iPhone5s without broad
 storage permission. A debug build can export them with `adb exec-out run-as
 org.un1box.android cat files/screenshots/NAME.png` using an authorized device.
 
