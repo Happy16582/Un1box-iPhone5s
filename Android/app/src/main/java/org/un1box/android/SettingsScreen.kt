@@ -124,13 +124,13 @@ internal fun SettingsScreen(host: GuestHost, onBack: () -> Unit) {
                         (s.realPxPerMm(host.selected?.board)?.let { " · real size" }
                             ?: if (s.scaling == ScreenScaling.PIXEL_PERFECT && s.integerScale > 0) " · ${s.integerScale}×" else "")
                     ActionRow(LtIcons.Layers, "Screen scaling", scalingSummary, tag = "screen_scaling") { host.navigate(Screen.SCREEN_SCALING) }
-                    SwitchRow(LtIcons.Play, "Unpause when you return", "iOS pauses while Un1box is in the background, unless apps are installing. On, it carries on when you come back; off, it waits for you to tap Resume", s.autoResume) { s.autoResume = it }
+                    SwitchRow(LtIcons.Play, "Unpause when you return", "iOS pauses while Un1box-iPhone5s is in the background, unless apps are installing. On, it carries on when you come back; off, it waits for you to tap Resume", s.autoResume) { s.autoResume = it }
                 }
                 SettingsGroup("Network") {
                     // The guest never sees a NAT: its only way out is the app's proxy on a private socket, so the mode
                     // decides everything the guest can reach (docs/NETWORK.md). Read when the device starts.
                     ChoiceRow(LtIcons.Signal, "Internet", GuestNetworkMode.entries, s.networkMode, { it.label },
-                        "Through Un1box's own proxy: the live web, or a dated capture of it. Off, nothing leaves the guest. Applies at once.",
+                        "Through Un1box-iPhone5s's own proxy: the live web, or a dated capture of it. Off, nothing leaves the guest. Applies at once.",
                         tag = "network_mode") {
                         s.networkMode = it
                         if (it == GuestNetworkMode.ARCHIVE && s.networkArchiveDate.isEmpty())
@@ -192,13 +192,13 @@ internal fun SettingsScreen(host: GuestHost, onBack: () -> Unit) {
                         "Start ${host.selected?.name} from its saved data after an unclean shutdown, keeping diagnostics", enabled = !host.busy, tag = "recover_guest") { host.recover(); onBack() }
                     ActionRow(LtIcons.Puzzle, "Update guest tools", host.selected?.let { "Install a newer .itpack into ${it.name}; it applies at the next start" } ?: "Select a device first",
                         enabled = host.selected != null && !host.active && !host.busy) { host.pickGuestTools() }
-                    ActionRow(LtIcons.Download, "Prepare from an IPSW", "Choose a device and iOS version; Un1box downloads Apple's firmware and builds it here",
+                    ActionRow(LtIcons.Download, "Prepare from an IPSW", "Choose a device and iOS version; Un1box-iPhone5s downloads Apple's firmware and builds it here",
                         enabled = !host.active && !host.busy) { host.openPreparation() }
                 }
                 SettingsGroup("About") {
-                    ActionRow(LtIcons.Info, "Un1box ${BuildConfig.VERSION_NAME}", "Classic iOS for Android") {}
-                    ActionRow(LtIcons.Code, "Source code", "github.com/KlugKlugTG/Un1box") {
-                        context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/KlugKlugTG/Un1box")))
+                    ActionRow(LtIcons.Info, "Un1box-iPhone5s ${BuildConfig.VERSION_NAME}", "Classic iOS for Android") {}
+                    ActionRow(LtIcons.Code, "Source code", "github.com/Happy16582/Un1box-iPhone5s-iPhone5s") {
+                        context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/Happy16582/Un1box-iPhone5s-iPhone5s")))
                     }
                     ActionRow(LtIcons.File, "Open source licenses", null, tag = "open_licenses") { host.openLicenses() }
                     Text("版权归 KlugKlugTG 所有", style = MaterialTheme.typography.bodySmall,
