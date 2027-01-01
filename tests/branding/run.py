@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """One name, everywhere it has to agree, checked as text.
 
-The app is Un1box. Renaming it touched four things that must match each other
+The app is Un1box-iPhone5s. Renaming it touched four things that must match each other
 and nothing else can check without a build:
 
   manifest   the label a launcher shows, and the package it belongs to
@@ -51,7 +51,7 @@ def the_label_is_the_product_name():
     label = re.search(r'android:label="([^"]+)"', manifest)
     require(label is not None, "the manifest names no app label, so the launcher shows the package")
     # The label is a resource because the jailbreak build is a second application beside this one and
-    # names itself "Un1box JB" (build.gradle.kts, resValue app_name): what must stay the product name is
+    # names itself "Un1box-iPhone5s JB" (build.gradle.kts, resValue app_name): what must stay the product name is
     # the default, which is what a launcher shows for the normal build.
     require(label.group(1) == "@string/app_name",
             f'the manifest labels the app "{label.group(1)}": it must be the app_name resource, so a '
@@ -59,7 +59,7 @@ def the_label_is_the_product_name():
     gradle = read(GRADLE)
     default = re.search(r'resValue\("string", "app_name", if \(jailbreak\) "[^"]+" else "([^"]+)"\)', gradle)
     require(default is not None, "build.gradle.kts defines no app_name resource, so the label is unresolved")
-    require(default.group(1) == "Un1box", f'the launcher would show "{default.group(1)}"')
+    require(default.group(1) == "Un1box-iPhone5s", f'the launcher would show "{default.group(1)}"')
     require("Chestnut" not in manifest, "the manifest still carries the old product name")
 
 
@@ -114,7 +114,7 @@ def the_native_library_is_built_loaded_and_named_for_the_package():
 
 
 CHECKS = [
-    ("android: the launcher label is Un1box", the_label_is_the_product_name),
+    ("android: the launcher label is Un1box-iPhone5s", the_label_is_the_product_name),
     ("android: namespace and applicationId are org.un1box.android", the_package_is_un1box),
     ("android: every source's package matches its directory", every_source_sits_in_its_own_package),
     ("android: the JNI library is built, loaded and named for the package",
