@@ -18,7 +18,14 @@ class DeviceOrderTest {
         assertEquals(ids, movedDeviceOrder(ids, "two", 0))
     }
 
-    @Test fun iphone5sModelsAreLabeledAndBothBoardsResolveToItsShell() {\n        assertEquals("iPhone 5s", shortProductName("iPhone6,1"))\n        assertEquals("iPhone 5s", shortProductName("iPhone6,2"))\n        assertEquals(DeviceHardware.PHONE_5S, DeviceHardware.forBoard("n51ap"))\n        assertEquals(DeviceHardware.PHONE_5S, DeviceHardware.forBoard("n53ap"))\n    }\n\n    @Test fun originalIpodTouchIsLabeledAsFirstGeneration() {
+    @Test fun iphone5sModelsAreLabeledAndBothBoardsResolveToItsShell() {
+        assertEquals("iPhone 5s", shortProductName("iPhone6,1"))
+        assertEquals("iPhone 5s", shortProductName("iPhone6,2"))
+        assertEquals(DeviceHardware.PHONE_5S, DeviceHardware.forBoard("n51ap"))
+        assertEquals(DeviceHardware.PHONE_5S, DeviceHardware.forBoard("n53ap"))
+    }
+
+    @Test fun originalIpodTouchIsLabeledAsFirstGeneration() {
         assertEquals("iPod touch 1G", shortProductName("iPod1,1"))
     }
 }
