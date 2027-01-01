@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
-Name=Chestnut
-Comment=Run a prepared iOS device with persistent private state
+Name=Un1box-iPhone5s
+Comment=Run classic iPhone OS and iOS devices with persistent private state
 Exec=AppRun
 Icon=lighttouch
 Terminal=false
