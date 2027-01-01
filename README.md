@@ -39,6 +39,7 @@ can change between versions.
 | iPhone 4 | 4.2.1, 4.3.5 | **Tested, slow** |
 | iPhone 4 | 6.1.3 | **Tested** |
 | iPad | 5.1.1 | **Tested** |
+| iPhone 5s | — | **Hardware profile only**: the 5s chassis and A7/M7 details are modeled, but the pinned QEMU engine has no A7 machine; guest firmware cannot yet be prepared or booted. See [compatibility notes](docs/COMPATIBILITY.md). |
 | iPhone 5 | 10.3.4 | **Experimental**: works, but runs much slower for now; preparing it on a phone takes 20 to 40 minutes and about 10 GB. |
 | Others in the [firmware catalog](Portable/firmware/firmware-catalog.json) | iPhone OS 1 to iOS 7 | Can be prepared and tried; [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md) records what has been run. |
 
