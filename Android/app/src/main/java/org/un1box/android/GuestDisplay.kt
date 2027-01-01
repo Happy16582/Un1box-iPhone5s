@@ -14,7 +14,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.layout.LayoutCoordinates
 
 /** Pointer IDs survive crossing and index changes. Pixel mapping belongs to native domain. */
-private const val TAG = "Un1boxInput"
+private const val TAG = "Un1box-iPhone5sInput"
 
 class GuestDisplay(context: Context, private val onError: (String) -> Unit = {}, private val isActiveOwner: () -> Boolean = { true }, private val ownerTicket: () -> Long = { 1L }, private val texturePlacement: (() -> LayoutCoordinates?)? = null,
                    private val engine: () -> IEngine?) : FrameLayout(context), SurfaceHolder.Callback {
