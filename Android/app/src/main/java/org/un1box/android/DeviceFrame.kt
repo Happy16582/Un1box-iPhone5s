@@ -117,7 +117,7 @@ internal data class DeviceSkin(
         val iphone5 = DeviceSkin(58.6f, 123.8f, 8.5f, 4.35f, 17.65f, 49.9f, 88.5f, 115f, 10.9f,
             Color(0xFF070708), SLATE, rimWidth = 0.6f, bezel = 1.8f, lightFront = true,
             power = 38f to 11.5f, volumeUp = 22f to 7.5f, volumeDown = 32f to 7.5f,
-            earpiece = GlassDetail(29.3f, 9.3f, 13f, 1.6f), frontCamera = GlassDetail(29.3f, 4.65f, 1.95f, 1.95f))
+            earpiece = GlassDetail(29.3f, 9.3f, 13f, 1.6f), frontCamera = GlassDetail(29.3f, 4.65f, 1.95f, 1.95f))\n        // iPhone 5s (n51ap/n53ap): same 4-inch chassis dimensions as iPhone 5, but the Home button\n        // has the stainless Touch ID sensing ring; the rear flash is the dual-LED True Tone unit.\n        val iphone5s = iphone5.copy(homeDiameter = 10.9f, homeCenterY = 115f, bezel = 1.8f)
         // iPad (first generation): 242.8 x 189.7 mm, 9.7" 4:3 panel (197.1 x 147.8 mm) centred in the glass, a wide
         // aluminium rim, Sleep/Wake at the top right and the volume rocker on the right edge below the side switch.
         val ipad = DeviceSkin(189.7f, 242.8f, 13f, 20.95f, 22.85f, 147.8f, 197.1f, 231.4f, 11.5f,
@@ -135,7 +135,7 @@ internal data class DeviceSkin(
         fun forBoard(board: String?): DeviceSkin = when {
             board == null -> ipodTouch2
             board.startsWith("n81") -> ipodTouch4
-            board.startsWith("n42") -> iphone5
+            board.startsWith("n42") -> iphone5\n            board.startsWith("n51") || board.startsWith("n53") -> iphone5s
             board.startsWith("k48") -> ipad
             board.startsWith("n90") -> iphone4
             board.startsWith("n82") || board.startsWith("n88") -> iphone3g
