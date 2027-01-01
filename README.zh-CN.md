@@ -1,17 +1,17 @@
-# Un1box
+# Un1box-iPhone5s
 
-<p align="center"><img src="./Picsart_26-10-25_03-23-04-384.jpg" alt="Un1box" width="700"></p>
+<p align="center"><img src="./Picsart_26-10-25_03-23-04-384.jpg" alt="Un1box-iPhone5s" width="700"></p>
 
 [English](README.md) · **简体中文**
 
-**Un1box** 在 Android 上运行经典 iPhone OS 与 iOS：选一台设备、选一个版本，在手机上准备它，然后一个真正
+**Un1box-iPhone5s** 在 Android 上运行经典 iPhone OS 与 iOS：选一台设备、选一个版本，在手机上准备它，然后一个真正
 可触摸的 iOS 设备就出现在窗口里。**目前仅支持 Android** —— 本仓库里的桌面版（Linux、Windows、macOS）仍以
 **Chestnut** 的名字发布，没有改动。界面提供简体中文（[docs/TRANSLATION.md](docs/TRANSLATION.md)）。
 
 它是 **[Chestnut](https://github.com/blake-lucas/Chestnut)** 的分支（更早还分自
 [Light Touch for Mac](https://github.com/samhenrigold/LightTouchMac)），建立在共用的
 [qemu-ios 引擎](https://github.com/blake-lucas/qemu-ios)之上。Chestnut 给了这个项目模拟器、设备准备流程和
-绝大部分代码；Un1box 增加了自己的 Android 应用、自己的名字和自己的方向。设置、商店、设备库和已准备系统的
+绝大部分代码；Un1box-iPhone5s 增加了自己的 Android 应用、自己的名字和自己的方向。设置、商店、设备库和已准备系统的
 格式都一样，所以任意一方准备的设备，另一方都能打开；一个已准备的系统可以支撑多个已保存的设备，各有自己的存储。
 
 Chestnut 以前叫 LightTouch。升级会保留你的设备，指向 LightTouch 仓库的旧链接也会转到新名字；代码里仍然写作
@@ -21,9 +21,9 @@ Discord：https://discord.gg/ZpEkAV47H9 · Telegram：https://t.me/hyperhle
 
 ## 下载
 
-[发布页](https://github.com/KlugKlugTG/Un1box/releases)。CI 每次提交都会构建，工作流的 `app_version` 输入
+[发布页](https://github.com/Happy16582/Un1box-iPhone5s-iPhone5s/releases)。CI 每次提交都会构建，工作流的 `app_version` 输入
 （默认 9.0）就是设置里显示的版本号。纯 Chestnut 版本（含桌面构建）在上游
-[upstream](https://github.com/blake-lucas/Chestnut/releases/latest)，v0.0.16。Un1box 仍处于早期，版本之间
+[upstream](https://github.com/blake-lucas/Chestnut/releases/latest)，v0.0.16。Un1box-iPhone5s 仍处于早期，版本之间
 可能有变化。
 
 ## 设备
@@ -34,7 +34,7 @@ Discord：https://discord.gg/ZpEkAV47H9 · Telegram：https://t.me/hyperhle
 | iPod touch 2G | 4.2.1 | **已验证** |
 | iPod touch 3G | 4.2.1 | **已验证** |
 | iPod touch 4G | 6.1.6 | **已验证**：在 Pixel 10 上，Infinity Blade 与 Infinity Blade II 全速运行，Epic Citadel 为 60 fps。 |
-| iPod touch 1G、初代 iPhone | iPhone OS 1 | **已验证**：可以在 Un1box 上启动并运行（2026-12-23）。 |
+| iPod touch 1G、初代 iPhone | iPhone OS 1 | **已验证**：可以在 Un1box-iPhone5s 上启动并运行（2026-12-23）。 |
 | iPhone 3GS | 5.1.1 | **已验证，较慢** |
 | iPhone 4 | 4.2.1、4.3.5 | **已验证，较慢** |
 | iPhone 4 | 6.1.3 | **已验证** |
@@ -46,7 +46,7 @@ Discord：https://discord.gg/ZpEkAV47H9 · Telegram：https://t.me/hyperhle
 
 | 平台 | 构建形式 | 状态 |
 | --- | --- | --- |
-| **Android** | APK，ARM64（Android 10+） | **这就是 Un1box。** 在 Poco F3 与 Pixel 10 上测试。图形、音频、触摸、倾斜、后置摄像头和 IPA 安装均可用；Legacy Store 可以像浏览网页一样浏览，并能在后台排队安装。 |
+| **Android** | APK，ARM64（Android 10+） | **这就是 Un1box-iPhone5s。** 在 Poco F3 与 Pixel 10 上测试。图形、音频、触摸、倾斜、后置摄像头和 IPA 安装均可用；Legacy Store 可以像浏览网页一样浏览，并能在后台排队安装。 |
 | Linux | x86_64 AppImage | Chestnut 前端。启动、输入、加速图形、音频、Legacy Store 和 IPA 安装均可用；用 `firmwarekit` 准备设备。 |
 | Windows | x86_64 ZIP | Chestnut 预览版。启动、图形、音频和商店安装已有用户确认。还不能准备设备：请复制已准备好的 `.itbase`。 |
 | macOS | Apple Silicon 应用 ZIP | 共用的桌面 UI 可以构建并打包；客户机服务尚未完全验证，需要 macOS 26。上游的 [Light Touch for Mac](https://github.com/samhenrigold/LightTouchMac/releases) 才是经过测试的 Mac 应用。 |
@@ -82,9 +82,9 @@ python3 tests/i18n/run.py        # 简体中文词表与界面覆盖
 
 ## 许可与致谢
 
-GPL 第 2 版或（按你的选择）任何更新版本；见 [LICENSE](LICENSE)。上游的作者身份与许可均予以保留。Un1box 之所以
+GPL 第 2 版或（按你的选择）任何更新版本；见 [LICENSE](LICENSE)。上游的作者身份与许可均予以保留。Un1box-iPhone5s 之所以
 存在，是因为 blake-lucas 的 **[Chestnut](https://github.com/blake-lucas/Chestnut)**，而后者又建立在
-Sam Henri Gold 的 [Light Touch for Mac](https://github.com/samhenrigold/LightTouchMac) 之上；Un1box 的名字与
+Sam Henri Gold 的 [Light Touch for Mac](https://github.com/samhenrigold/LightTouchMac) 之上；Un1box-iPhone5s 的名字与
 Android 应用是自己的，下面的模拟器是他们的。
 
 它还建立在 [qemu-ios](https://github.com/samhenrigold/qemu-ios)、[QEMU](https://www.qemu.org)、
@@ -93,4 +93,4 @@ libusbmuxd、libplist、libtatsu、上游的 usbmuxd 分支、iBoot32Patcher、F
 OpenSSL、Swift 及其 Foundation、swift-crypto、ZIPFoundation，以及 Unrar.swift 与 RARLAB 的 UnRAR 之上。
 请保留各软件包随附的许可证与源码声明。
 
-iPhone、iPod touch 和 iPad 是 Apple Inc. 的商标。Un1box 与 Apple 无关。
+iPhone、iPod touch 和 iPad 是 Apple Inc. 的商标。Un1box-iPhone5s 与 Apple 无关。
