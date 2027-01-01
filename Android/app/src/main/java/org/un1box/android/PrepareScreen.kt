@@ -209,7 +209,7 @@ private fun DeviceStep(state: PrepareState, onAdvanced: () -> Unit, onImport: ()
             firmwares.minOf { it.support })
     }
     if (others.isNotEmpty()) {
-        SectionLabel("Not tested on Un1box yet")
+        SectionLabel("Not tested on Un1box-iPhone5s yet")
         Text("These may not start, or may not work fully. Try them and see.", Modifier.padding(bottom = 6.dp),
             style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         for ((product, firmwares) in others) {
@@ -240,7 +240,7 @@ private fun DeviceRow(state: PrepareState, product: String, detail: String, supp
 @Composable
 private fun VersionStep(state: PrepareState) {
     val name = shortProductName(state.productType)
-    Heading("Choose iOS for $name", "Tested versions are checked on Un1box; the others are yours to try.")
+    Heading("Choose iOS for $name", "Tested versions are checked on Un1box-iPhone5s; the others are yours to try.")
     val firmwares = state.catalog.filter { it.productType == state.productType }.sortedWith(versionOrder.reversed())
     val betas = firmwares.count { it.prerelease.isNotEmpty() }
     val shown = firmwares.filter { it.prerelease.isEmpty() || state.showBetas }
@@ -271,7 +271,7 @@ private fun ColumnScope.PreparedCopyStep(state: PrepareState, busy: Boolean, onC
     val firmware = state.firmware ?: return
     val name = shortProductName(firmware.productType)
     val context = androidx.compose.ui.platform.LocalContext.current
-    Heading("$name, iOS ${firmware.label}", "Un1box can't build this version on a phone yet. Prepare it on a computer, then add it here.")
+    Heading("$name, iOS ${firmware.label}", "Un1box-iPhone5s can't build this version on a phone yet. Prepare it on a computer, then add it here.")
     if (firmware.support != Support.TESTED) Text("${firmware.support.label}: ${firmware.support.detail}", Modifier.padding(bottom = 12.dp),
         style = MaterialTheme.typography.bodySmall, color = when (firmware.support) {
             Support.UNTESTED -> MaterialTheme.colorScheme.onSurfaceVariant
@@ -289,12 +289,12 @@ private fun ColumnScope.PreparedCopyStep(state: PrepareState, busy: Boolean, onC
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Button(onClick = onChoosePrepared, enabled = !busy, modifier = Modifier.testTag("prepare_choose_prepared")) { Text("Choose the folder") }
             TextButton(onClick = { context.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW,
-                android.net.Uri.parse("https://github.com/KlugKlugTG/Un1box/blob/main/docs/ASSETS.md#5-prepare-a-system-from-an-ipsw-instead"))) }) { Text("How") }
+                android.net.Uri.parse("https://github.com/Happy16582/Un1box-iPhone5s/blob/main/docs/ASSETS.md#5-prepare-a-system-from-an-ipsw-instead"))) }) { Text("How") }
         }
     }
     Spacer(Modifier.height(12.dp))
     Text(if (needsBootrom(firmware.board)) "This device also needs its boot file; add it from Settings after it is created."
-        else "This device needs no boot file. Un1box's guest tools are added for you.",
+        else "This device needs no boot file. Un1box-iPhone5s's guest tools are added for you.",
         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
 }
 
@@ -365,7 +365,7 @@ private fun ColumnScope.FilesStep(state: PrepareState, busy: Boolean, onChooseIp
     }
     Spacer(Modifier.height(12.dp))
     val cost = preparationCost(firmware)
-    Text("Takes ${cost.time} and needs about ${cost.space} free. " + cost.note.ifEmpty { "You can leave Un1box while it works." },
+    Text("Takes ${cost.time} and needs about ${cost.space} free. " + cost.note.ifEmpty { "You can leave Un1box-iPhone5s while it works." },
         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
     Spacer(Modifier.height(20.dp))
     val fetching = state.autoPrepare || IpswDownload.running || state.romChecking
@@ -429,7 +429,7 @@ private fun Progress(state: PrepareState, preparing: Boolean, busy: Boolean, onP
                 if (total > 0 && done > 0) LinearProgressIndicator(progress = { (done.toFloat() / total).coerceIn(0f, 1f) }, Modifier.fillMaxWidth())
                 else LinearProgressIndicator(Modifier.fillMaxWidth())
                 Spacer(Modifier.height(12.dp))
-                Text("This takes ${preparationCost(firmware).time}. You can leave Un1box; preparation continues in the background.",
+                Text("This takes ${preparationCost(firmware).time}. You can leave Un1box-iPhone5s; preparation continues in the background.",
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)
                 Spacer(Modifier.height(24.dp))
                 OutlinedButton(onClick = onCancel, enabled = phase != "cancelling", modifier = Modifier.testTag("cancel_preparation")) { Text("Cancel") }
