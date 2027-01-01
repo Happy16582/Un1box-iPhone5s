@@ -33,7 +33,7 @@ internal class StoreInstaller private constructor(private val context: Context) 
 
     /** The usbmux socket of the running guest, or null. Set by the activity, which polls the worker. */
     @Volatile var socket: String? = null
-    /** Un1box is on screen: no notification is needed to say a queue finished. */
+    /** Un1box-iPhone5s is on screen: no notification is needed to say a queue finished. */
     @Volatile var visible = false
     /** Posted to the main thread when the queue changes, and with the guest's app list after each install. */
     @Volatile var onChanged: (List<QueueItem>) -> Unit = {}
@@ -95,7 +95,7 @@ internal class StoreInstaller private constructor(private val context: Context) 
             if (items.size > 1) " · $position of ${items.size}" else "", current.overall)
     }
 
-    /** Normal behaviour once nothing is installing and nobody is looking: the guest pauses, as it does when Un1box is left. */
+    /** Normal behaviour once nothing is installing and nobody is looking: the guest pauses, as it does when Un1box-iPhone5s is left. */
     private fun pauseGuest() {
         val connection = object : ServiceConnection {
             override fun onServiceConnected(name: ComponentName, binder: IBinder) {
