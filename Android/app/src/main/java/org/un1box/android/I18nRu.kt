@@ -251,7 +251,7 @@ internal object I18nRu {
         put("Start it now", "Запустить сейчас")
         put("Tested, slow", "Проверено, медленно")
         put("Top Grossing", "Топ по выручке")
-        put("Un1box guest", "Гостевая система Un1box")
+        put("Un1box-iPhone5s guest", "Гостевая система Un1box-iPhone5s")
         put("Unpacking · ", "Распаковка · ")
         put("front camera", "фронтальная камера")
         put("is truncated", "усечён")
@@ -361,7 +361,7 @@ internal object I18nRu {
         put("Required · .itbase", "Требуется · .itbase")
         put("Share hitch report", "Поделиться отчётом о подтормаживаниях")
         put("Termination Reason", "Причина завершения")
-        put("Un1box preparation", "Подготовка Un1box")
+        put("Un1box-iPhone5s preparation", "Подготовка Un1box-iPhone5s")
         put("Update guest tools", "Обновить гостевые инструменты")
         put("Waiting to install", "Ожидание установки")
         put("Worker unavailable", "Рабочий процесс недоступен")
@@ -375,7 +375,7 @@ internal object I18nRu {
         put("Present on a worker", "Представление в рабочем потоке")
         put("Show in device view", "Показать в представлении устройства")
         put("Try adding it again", "Попробуйте добавить ещё раз")
-        put("Un1box downloads it", "Un1box скачает его")
+        put("Un1box-iPhone5s downloads it", "Un1box-iPhone5s скачает его")
         put("detailed timing off", "подробный хронометраж выключен")
         put("iOS firmware (IPSW)", "Прошивка iOS (IPSW)")
         put("vCPU on a host core", "vCPU на ядре хоста")
@@ -401,7 +401,7 @@ internal object I18nRu {
         put("Headphones or speaker", "Наушники или динамик")
         put("Local network", "Локальная сеть")
         put("Let the guest reach devices on your own network, such as a NAS. Off, the proxy is the only thing it can reach.", "Разрешить гостю видеть устройства в вашей сети, например NAS. Выключено — он видит только прокси.")
-        put("Through Un1box's own proxy: the live web, or a dated capture of it. Off, nothing leaves the guest. Applies at once.", "Через собственный прокси Un1box: живой интернет или его датированный снимок. Выключено — из гостя ничего не выходит. Применяется сразу.")
+        put("Through Un1box-iPhone5s's own proxy: the live web, or a dated capture of it. Off, nothing leaves the guest. Applies at once.", "Через собственный прокси Un1box-iPhone5s: живой интернет или его датированный снимок. Выключено — из гостя ничего не выходит. Применяется сразу.")
         put("Archive date", "Дата архива")
         put("The day the archive shows, as YYYY-MM-DD, from 1996 to today.", "День, который показывает архив: ГГГГ-ММ-ДД, с 1996 года по сегодня.")
         put("YYYY-MM-DD", "ГГГГ-ММ-ДД")
@@ -449,7 +449,7 @@ internal object I18nRu {
         put("Guest worker unavailable", "Гостевой рабочий процесс недоступен")
         put("No guest frame available", "Нет доступного гостевого кадра")
         put("Not made for this device", "Не предназначено для этого устройства")
-        put("Not tested on Un1box yet", "Ещё не проверено на Un1box")
+        put("Not tested on Un1box-iPhone5s yet", "Ещё не проверено на Un1box-iPhone5s")
         put("Packing the iOS storage…", "Упаковка хранилища iOS…")
         put("Prepared output retained", "Результат подготовки сохранён")
         put("Screen off · tap to wake", "Экран выключен · нажмите, чтобы разбудить")
@@ -496,7 +496,7 @@ internal object I18nRu {
         put("Experimental cache selection", "Экспериментальный выбор кэша")
         put("Prepare from an IPSW instead", "Подготовить из IPSW вместо этого")
         put("Start the device to install.", "Запустите устройство, чтобы установить.")
-        put("Un1box finds the files in it", "Un1box сам найдёт в ней файлы")
+        put("Un1box-iPhone5s finds the files in it", "Un1box-iPhone5s сам найдёт в ней файлы")
         put(", and the device's boot file.", ", а также загрузочный файл устройства.")
         put("Couldn't load the collections", "Не удалось загрузить подборки")
         put("Firmware worker unavailable: ", "Рабочий процесс прошивки недоступен: ")
@@ -507,7 +507,7 @@ internal object I18nRu {
         put("the guest has named no camera", "гость не указал камеру")
         put("warming up (sampling resumed)", "прогрев (выборка возобновлена)")
         put("Cannot read the selected file.", "Не удалось прочитать выбранный файл.")
-        put("Checked on Un1box for Android.", "Проверено на Un1box для Android.")
+        put("Checked on Un1box-iPhone5s for Android.", "Проверено на Un1box-iPhone5s для Android.")
         put("Firmware worker restart failed", "Не удалось перезапустить рабочий процесс прошивки")
         put("Guest audio format unavailable", "Гостевой формат аудио недоступен")
         put("Licenses could not be loaded: ", "Не удалось загрузить лицензии: ")
@@ -539,7 +539,7 @@ internal object I18nRu {
         put("the guest is on the front camera", "гостевая система использует фронтальную камеру")
         put("Application Specific Information:", "Сведения о приложении:")
         put("Couldn't check the Legacy Store: ", "Не удалось проверить классический магазин: ")
-        put("Encrypted — cannot open in Un1box", "Зашифровано — нельзя открыть в Un1box")
+        put("Encrypted — cannot open in Un1box-iPhone5s", "Зашифровано — нельзя открыть в Un1box-iPhone5s")
         put("Invalid executable load commands.", "Недопустимые команды загрузки исполняемого файла.")
         put("Not checked for compatibility yet", "Совместимость ещё не проверена")
         put("Record the next app launch (30 s)", "Записать следующий запуск приложения (30 с)")
@@ -555,7 +555,7 @@ internal object I18nRu {
         put("A fresh firmware worker is required", "Требуется новый рабочий процесс прошивки")
         put("Could not create a download folder.", "Не удалось создать папку загрузок.")
         put("Couldn't check for newer versions. ", "Не удалось проверить новые версии. ")
-        put("Keep Un1box open until it finishes.", "Не закрывайте Un1box до завершения.")
+        put("Keep Un1box-iPhone5s open until it finishes.", "Не закрывайте Un1box-iPhone5s до завершения.")
         put("This app has no catalog identifier.", "У этого приложения нет идентификатора каталога.")
         put("skipped (a newer frame replaced it)", "пропущено (заменено более новым кадром)")
         put("——— iOS system log, last launch ———", "——— Системный журнал iOS, последний запуск ———")
@@ -631,19 +631,19 @@ internal object I18nRu {
         put("No active guest session; touch was not admitted", "Нет активного гостевого сеанса; касание не принято")
         put("Nobody has tried these yet. They may not start.", "Их ещё никто не пробовал. Они могут не запуститься.")
         put("The IPA uses an unsupported compression method.", "В IPA использован неподдерживаемый метод сжатия.")
-        put("Your device is prepared. Open Un1box to add it.", "Устройство подготовлено. Откройте Un1box, чтобы добавить его.")
+        put("Your device is prepared. Open Un1box-iPhone5s to add it.", "Устройство подготовлено. Откройте Un1box-iPhone5s, чтобы добавить его.")
         put("Include apps that won't run to see every result.", "Включите неработающие приложения, чтобы увидеть все результаты.")
         put("Legacy Store returned a different archived copy.", "Классический магазин вернул другую архивную копию.")
         put("Legacy Store sent an unreadable collection list.", "Классический магазин вернул нечитаемый список подборок.")
         put("This IPA needs an unsupported executable format.", "Для этого IPA нужен неподдерживаемый формат исполняемого файла.")
         put("This app needs a newer processor than the guest.", "Этому приложению нужен процессор новее, чем у гостевой системы.")
-        put("Un1box is still starting; try again in a moment.", "Un1box ещё запускается, повторите попытку чуть позже.")
-        put("Un1box needs Apple's stock IPSW for this version", "Для этой версии нужен оригинальный IPSW от Apple")
+        put("Un1box-iPhone5s is still starting; try again in a moment.", "Un1box-iPhone5s ещё запускается, повторите попытку чуть позже.")
+        put("Un1box-iPhone5s needs Apple's stock IPSW for this version", "Для этой версии нужен оригинальный IPSW от Apple")
         put("Legacy Store sent unreadable version information.", "Классический магазин вернул нечитаемые сведения о версии.")
         put("The IPA contains a symbolic link outside its app.", "IPA содержит символьную ссылку за пределами приложения.")
         put("The prepared device is kept; try adding it again.", "Подготовленное устройство сохранено; попробуйте добавить его снова.")
         put("This app is not made for the guest device family.", "Это приложение не предназначено для семейства устройств гостевой системы.")
-        put("Un1box needs Apple's stock IPSW for this version.", "Для этой версии нужен оригинальный IPSW от Apple.")
+        put("Un1box-iPhone5s needs Apple's stock IPSW for this version.", "Для этой версии нужен оригинальный IPSW от Apple.")
         put("Camera unavailable: Android has no camera service.", "Камера недоступна: в Android нет службы камеры.")
         put("Guest app services are not included in this build.", "В этой сборке службы гостевых приложений недоступны.")
         put("The app has invalid bundle or executable metadata.", "У приложения недопустимые метаданные bundle или исполняемого файла.")
@@ -654,11 +654,11 @@ internal object I18nRu {
         put("Not shut down cleanly; it recovers at the next start", "Завершение было некорректным; восстановление при следующем запуске")
         put("Stop the running device to switch to or add another.", "Остановите работающее устройство, чтобы переключиться или добавить другое.")
         put("The apps on a device are read from it while it runs.", "Приложения устройства читаются с него, пока оно работает.")
-        put("This build of Un1box has no device preparation tools", "В этой сборке Un1box нет инструментов подготовки устройств")
+        put("This build of Un1box-iPhone5s has no device preparation tools", "В этой сборке Un1box-iPhone5s нет инструментов подготовки устройств")
         put("Touch trace selection requires a fresh unused worker", "Для выбора трассировки касаний нужен новый неиспользованный рабочий процесс")
         put("Preparing a device; return to view progress or cancel", "Идёт подготовка устройства; вернитесь, чтобы увидеть прогресс или отменить")
         put("This IPA does not contain a supported ARM executable.", "Этот IPA не содержит поддерживаемого ARM-исполняемого файла.")
-        put("Un1box sets up a device for you, right on this phone:", "Un1box подготовит устройство прямо на этом телефоне:")
+        put("Un1box-iPhone5s sets up a device for you, right on this phone:", "Un1box-iPhone5s подготовит устройство прямо на этом телефоне:")
         put("Camera unavailable: this phone reports no back camera.", "Камера недоступна: телефон сообщает об отсутствии тыловой камеры.")
         put("Reading a device's apps is not included in this build.", "В этой сборке чтение приложений устройства недоступно.")
         put("The first start takes longer while iOS sets itself up.", "Первый запуск занимает больше времени: iOS настраивается.")
@@ -691,40 +691,40 @@ internal object I18nRu {
         put("Microphone unavailable: this phone refused 44.1 kHz mono capture.", "Микрофон недоступен: телефон отклонил монофоническую запись 44,1 кГц.")
         put("This copy is encrypted or has not been classified as installable.", "Эта копия зашифрована или не признана пригодной для установки.")
         put("This worker is disposing; vCPU accounting requires a fresh worker", "Этот рабочий процесс завершается; для учёта vCPU нужен новый рабочий процесс")
-        put("Tested versions are checked on Un1box; the others are yours to try.", "Проверенные версии протестированы в Un1box, остальные можно попробовать самому.")
+        put("Tested versions are checked on Un1box-iPhone5s; the others are yours to try.", "Проверенные версии протестированы в Un1box-iPhone5s, остальные можно попробовать самому.")
         put("The guest was busy for the whole frame: more guest work than usual.", "Гостевая система была занята весь кадр: работы больше обычного.")
         put("Without the microphone permission the emulated device has no input.", "Без разрешения на микрофон у эмулируемого устройства не будет ввода.")
         put("This worker is disposing; recovery and Start require a fresh worker.", "Этот рабочий процесс завершается; для восстановления и запуска нужен новый.")
         put("Camera unavailable: this phone offers no YUV size the device can use.", "Камера недоступна: телефон не предоставляет подходящий устройству размер YUV.")
         put("Capture engine timing for the app on screen, for tools/perf/profile.py", "Сбор данных о времени движка для приложения на экране, для tools/perf/profile.py")
-        put("This device needs no boot file. Un1box's guest tools are added for you.", "Этому устройству не нужен загрузочный файл. Гостевые инструменты Un1box добавятся сами.")
+        put("This device needs no boot file. Un1box-iPhone5s's guest tools are added for you.", "Этому устройству не нужен загрузочный файл. Гостевые инструменты Un1box-iPhone5s добавятся сами.")
         put("Apps you install from the Legacy Store or from an IPA file show up here.", "Приложения, установленные из классического магазина или из файла IPA, появятся здесь.")
         put("Required for iPod touch 1G and 2G, and the original iPhone · bootrom.bin", "Нужен для iPod touch 1G и 2G, а также оригинального iPhone · bootrom.bin")
         put("iOS comes from Apple, or the Internet Archive when Apple no longer has it", "iOS берётся у Apple, а если Apple его больше не хранит — из Internet Archive")
-        put("As on the real device; Un1box emulates it, so speed depends on your phone.", "Как на настоящем устройстве; Un1box эмулирует его, поэтому скорость зависит от вашего телефона.")
+        put("As on the real device; Un1box-iPhone5s emulates it, so speed depends on your phone.", "Как на настоящем устройстве; Un1box-iPhone5s эмулирует его, поэтому скорость зависит от вашего телефона.")
         put("Cancel preparation and wait for a terminal result before closing the worker", "Отмените подготовку и дождитесь окончательного результата, прежде чем закрывать рабочий процесс")
         put("Guest start request was lost; select Start or Recover retained state again.", "Запрос на запуск гостевой системы потерян; снова выберите «Запустить» или «Восстановить сохранённое состояние».")
         put("Without the boot file this device will not start; you can still add it now.", "Без загрузочного файла это устройство не запустится; добавить его можно и сейчас.")
         put("64 KB, part of the chip rather than the IPSW. The same for every iOS version.", "64 КБ, часть чипа, а не IPSW. Одинаков для всех версий iOS.")
         put("The emulator stopped. The device's data is kept; press Start to run it again.", "Эмулятор остановлен. Данные устройства сохранены; нажмите «Запустить», чтобы продолжить.")
-        put("Un1box needs Apple's stock IPSW for this version, and the device's boot file.", "Для этой версии нужен оригинальный IPSW от Apple и загрузочный файл устройства.")
-        put("Checked on Un1box for Android, but slower than the iPod touch 2G on iOS 3.1.3.", "Проверено в Un1box для Android, но медленнее, чем iPod touch 2G на iOS 3.1.3.")
+        put("Un1box-iPhone5s needs Apple's stock IPSW for this version, and the device's boot file.", "Для этой версии нужен оригинальный IPSW от Apple и загрузочный файл устройства.")
+        put("Checked on Un1box-iPhone5s for Android, but slower than the iPod touch 2G on iOS 3.1.3.", "Проверено в Un1box-iPhone5s для Android, но медленнее, чем iPod touch 2G на iOS 3.1.3.")
         put("Its apps, settings and data are removed from this phone. This can't be undone.", "Его приложения, настройки и данные будут удалены с телефона. Отменить это нельзя.")
-        put("Starts in Light Touch for Mac's checks; not yet checked on Un1box for Android.", "Запускается в проверках Light Touch for Mac; в Un1box для Android ещё не проверялось.")
+        put("Starts in Light Touch for Mac's checks; not yet checked on Un1box-iPhone5s for Android.", "Запускается в проверках Light Touch for Mac; в Un1box-iPhone5s для Android ещё не проверялось.")
         put("This worker is disposing; experimental cache selection requires a fresh worker", "Этот рабочий процесс завершается; для экспериментального выбора кэша нужен новый рабочий процесс")
         put("Start and recovery require a fresh unused guest worker. Stop this worker first.", "Для запуска и восстановления нужен новый неиспользованный гостевой рабочий процесс. Сначала остановите текущий.")
         put("This device also needs its boot file; add it from Settings after it is created.", "Этому устройству также нужен загрузочный файл; добавьте его в настройках после создания.")
         put("Recording the system log for 30 seconds. Open the app now and wait for it to quit.", "Запись системного журнала в течение 30 секунд. Откройте приложение сейчас и дождитесь его выхода.")
-        put("Choose a device and iOS version; Un1box downloads Apple's firmware and builds it here", "Выберите устройство и версию iOS; Un1box загрузит прошивку Apple и соберёт её здесь")
+        put("Choose a device and iOS version; Un1box-iPhone5s downloads Apple's firmware and builds it here", "Выберите устройство и версию iOS; Un1box-iPhone5s загрузит прошивку Apple и соберёт её здесь")
         put("Space iOS frees is not given back to your phone yet, so a device's changes only grow.", "Освобождённое iOS место пока не возвращается телефону, поэтому изменения устройства только растут.")
         put("iOS rejected the app's code signature and closed it. This is not an emulation problem.", "iOS отклонил подпись кода приложения и закрыл его. Это не проблема эмуляции.")
         put("Off, they set your phone's volume as usual; the device's own volume buttons are on screen", "В выключенном состоянии они регулируют громкость телефона как обычно; собственные кнопки громкости устройства — на экране")
         put("A button that pauses iOS and opens the frame inspector, to pick apart a hitch you just saw", "Кнопка, которая приостанавливает iOS и открывает инспектор кадров, чтобы разобрать только что увиденный рывок")
-        put("Camera off: Un1box has no camera permission. Turn the switch off and on again to grant it.", "Камера выключена: у Un1box нет разрешения на камеру. Выключите и снова включите переключатель, чтобы выдать его.")
+        put("Camera off: Un1box-iPhone5s has no camera permission. Turn the switch off and on again to grant it.", "Камера выключена: у Un1box-iPhone5s нет разрешения на камеру. Выключите и снова включите переключатель, чтобы выдать его.")
         put("The emulator stopped unexpectedly. The device's data is kept; press Start to run it again.", "Эмулятор неожиданно остановился. Данные устройства сохранены; нажмите «Запустить», чтобы продолжить.")
         put("Detailed timing: on (selection.tsv has the per-frame breakdown, events.tsv the raw records)", "Подробное измерение времени: вкл (selection.tsv — разбивка по кадрам, events.tsv — исходные записи)")
         put("The vCPU was runnable but often off-CPU: the phone scheduled other work or slowed the core.", "vCPU был готов к работе, но часто вне CPU: телефон планировал другую работу или снижал частоту ядра.")
-        put("Un1box can't build this version on a phone yet. Prepare it on a computer, then add it here.", "Un1box пока не может собрать эту версию на телефоне. Подготовьте её на компьютере и добавьте сюда.")
+        put("Un1box-iPhone5s can't build this version on a phone yet. Prepare it on a computer, then add it here.", "Un1box-iPhone5s пока не может собрать эту версию на телефоне. Подготовьте её на компьютере и добавьте сюда.")
         put("Search the archive of classic iOS apps. Versions that run on this device are picked for you.", "Поиск по архиву классических приложений iOS. Версии, работающие на этом устройстве, подбираются автоматически.")
         put("Save & Stop keeps everything as it is, open apps included, and picks up right here next time.", "«Сохранить и остановить» сохраняет всё как есть, включая открытые приложения, и в следующий раз продолжит с этого места.")
         put("The guest has not drawn enough frames to inspect. Resume, play for a few seconds and try again.", "Гостевая система нарисовала слишком мало кадров для проверки. Продолжите, поиграйте несколько секунд и повторите.")
@@ -732,14 +732,14 @@ internal object I18nRu {
         put("Downloads come from Apple's servers when ipsw.me lists them, otherwise from the Internet Archive.", "Загрузки идут с серверов Apple, если они есть на ipsw.me, иначе из Internet Archive.")
         put("The Legacy Store doesn't have this app, so there is no page for it and no newer version to offer.", "В классическом магазине нет этого приложения, поэтому нет ни страницы, ни новой версии.")
         put("Hand-picked by the archive. Whether a version runs on this device is checked when you open an app.", "Отобрано архивом вручную. Работоспособность версии на этом устройстве проверяется при открытии приложения.")
-        put("Microphone off: Un1box has no microphone permission. Turn the switch off and on again to grant it.", "Микрофон выключен: у Un1box нет разрешения на микрофон. Выключите и снова включите переключатель, чтобы выдать его.")
+        put("Microphone off: Un1box-iPhone5s has no microphone permission. Turn the switch off and on again to grant it.", "Микрофон выключен: у Un1box-iPhone5s нет разрешения на микрофон. Выключите и снова включите переключатель, чтобы выдать его.")
         put("iOS shuts down like holding the power button: apps close and the device turns off. Your apps and data are kept.", "iOS выключается так же, как при удержании кнопки питания: приложения закрываются, устройство отключается. Приложения и данные сохраняются.")
         put("iOS closed the app because it took too long to start. The emulator was too slow; the app itself is probably fine.", "iOS закрыл приложение, потому что оно слишком долго запускалось. Эмулятор был слишком медленным; само приложение, скорее всего, в порядке.")
-        put("Could not reach Legacy Store. Check your connection, and that Un1box is allowed network access in Android's app settings.", "Не удалось подключиться к классическому магазину. Проверьте соединение и то, что Un1box разрешён доступ к сети в настройках приложений Android.")
+        put("Could not reach Legacy Store. Check your connection, and that Un1box-iPhone5s is allowed network access in Android's app settings.", "Не удалось подключиться к классическому магазину. Проверьте соединение и то, что Un1box-iPhone5s разрешён доступ к сети в настройках приложений Android.")
         put("Stereo sound, as through the headphone jack; off plays through the device's speaker. Applies the next time the device starts", "Стереозвук, как через разъём для наушников; выключено — звук идёт из динамика устройства. Применяется при следующем запуске устройства")
         put("There is no crash report, so the app didn't crash. Either iOS closed it (for example, to free memory) or it is still running.", "Отчёта о сбое нет, значит приложение не упало. Либо iOS закрыл его (например, чтобы освободить память), либо оно всё ещё работает.")
         put("Records each frame's guest CPU, GL and lock time so the overlay and inspector can explain slow frames. Costs about 6% speed while on.", "Записывает время гостевого CPU, GL и блокировок для каждого кадра, чтобы оверлей и инспектор могли объяснить медленные кадры. Во включённом состоянии снижает скорость примерно на 6%.")
-        put("iOS pauses while Un1box is in the background, unless apps are installing. On, it carries on when you come back; off, it waits for you to tap Resume", "iOS приостанавливается, когда Un1box в фоне, кроме случая установки приложений. Включено — работа продолжается при возвращении; выключено — ждёт нажатия «Продолжить»")
+        put("iOS pauses while Un1box-iPhone5s is in the background, unless apps are installing. On, it carries on when you come back; off, it waits for you to tap Resume", "iOS приостанавливается, когда Un1box-iPhone5s в фоне, кроме случая установки приложений. Включено — работа продолжается при возвращении; выключено — ждёт нажатия «Продолжить»")
         put("On a Mac, Light Touch for Mac's firmwarekit tool prepares it and packs it into an .itbase folder. Copy that folder to this phone, then choose it here:", "На Mac инструмент firmwarekit из Light Touch for Mac подготовит его и упакует в папку .itbase. Скопируйте эту папку на телефон и выберите её здесь:")
         put("Native GLES runs the guest on Android's own GPU driver. ANGLE runs it on the translator this build carries: it can help or hurt, and it applies on the next fresh guest start.", "Нативный GLES запускает гостевую систему на собственном драйвере GPU Android. ANGLE использует встроенный в эту сборку транслятор: он может помочь или навредить; применяется при следующем чистом запуске гостевой системы.")
         put("This build carries no bundled ANGLE provider, so Android's GPU driver is the only choice.", "В эту сборку не входит провайдер ANGLE, поэтому доступен только драйвер GPU Android.")
@@ -747,7 +747,7 @@ internal object I18nRu {
         put("Skips large emulator-code cleanups after app changes. Uses more RAM and may slightly lower steady-state game speed; applies after restarting the emulated iPhone.", "Пропускает масштабную очистку кода эмулятора после смены приложений. Расходует больше ОЗУ и может немного снизить стабильную скорость игр; применяется после перезапуска эмулируемого iPhone.")
         put("Turn on Detailed frame timing in Settings › Diagnostics to see where each frame's time went: guest CPU, GL and lock waits. It costs a few percent of speed while on.", "Включите «Подробное измерение кадров» в «Настройки › Диагностика», чтобы увидеть, на что ушло время каждого кадра: гостевой CPU, GL и ожидание блокировок. Во включённом состоянии теряется несколько процентов скорости.")
         put("The frame copy into the guest's surface runs on a worker thread. Off copies it on the CPU instead, which can be steadier when the guest is waiting most of its frame anyway. Applies at the next guest start.", "Копирование кадра в поверхность гостевой системы выполняется в рабочем потоке. Выключено — копирование идёт на CPU, что может быть стабильнее, когда гостевая система всё равно большую часть кадра ждёт. Применяется при следующем запуске гостевой системы.")
-        put("The emulator's log shows glMapBuffer had no device memory to hand back: the app created the buffer with a NULL data pointer, so the emulator returned 0. That is a gap in Un1box's graphics support, not an app-version mismatch.", "Журнал эмулятора показывает, что у glMapBuffer не было памяти устройства для возврата: приложение создало буфер с указателем данных NULL, поэтому эмулятор вернул 0. Это пробел в поддержке графики Un1box, а не несовместимость версии приложения.")
+        put("The emulator's log shows glMapBuffer had no device memory to hand back: the app created the buffer with a NULL data pointer, so the emulator returned 0. That is a gap in Un1box-iPhone5s's graphics support, not an app-version mismatch.", "Журнал эмулятора показывает, что у glMapBuffer не было памяти устройства для возврата: приложение создало буфер с указателем данных NULL, поэтому эмулятор вернул 0. Это пробел в поддержке графики Un1box-iPhone5s, а не несовместимость версии приложения.")
         put("This phone's microphone becomes the device's input, for Voice Memos, Shazam and anything else that records; iOS asks inside the device the first time an app records. Android asks for the microphone permission when you turn this on. Applies the next time the device starts", "Микрофон телефона становится входом устройства — для «Диктофона», Shazam и всего остального, что записывает звук; при первой записи приложения iOS спросит внутри устройства. Android запросит разрешение на микрофон, когда вы это включите. Применяется при следующем запуске устройства")
         put("The frame block models a transfer's full hardware span (3 ms for a full screen), which the guest waits for as emulated time. Off ends a transfer when its pixels are written, which takes that span out of every frame the display pipeline shows. Applies at the next guest start.", "Блок кадра моделирует полную аппаратную длительность передачи (3 мс для полного экрана), и гостевая система ждёт её как эмулируемое время. Выключено — передача завершается, когда записаны её пиксели, что убирает эту длительность из каждого кадра, показываемого конвейером дисплея. Применяется при следующем запуске гостевой системы.")
         put("With headphones, iOS plays games and music in stereo, unchanged.\n\nOn the speaker, iOS reshapes the sound for the device's small built-in speaker: mono, with the bass cut and a limiter to protect it. That processing runs on the emulated CPU, so games run a little slower, and the sound is closer to an old iPod's speaker than to your phone's.\n\nHeadphones also turn off the speaker's protection limiter. Some games count on it to keep loud sounds in check and can sound distorted without it; if a game crackles or clips, switch this off and restart the device.", "С наушниками iOS воспроизводит игры и музыку в стерео, без обработки.\n\nЧерез динамик iOS перестраивает звук под маленький встроенный динамик устройства: моно, с обрезанными низами и ограничителем для его защиты. Эта обработка идёт на эмулируемом CPU, поэтому игры работают немного медленнее, а звук ближе к динамику старого iPod, чем к вашему телефону.\n\nНаушники также отключают защитный ограничитель динамика. Некоторые игры рассчитывают на него, чтобы сдерживать громкие звуки, и без него могут звучать с искажениями; если игра трещит или клиппует, выключите эту опцию и перезапустите устройство.")
@@ -945,7 +945,7 @@ internal object I18nRu {
         put("Use anyway", "Всё равно использовать")
         put("Boot ROM", "Boot ROM")
         put("64 KB · downloaded for you", "64 КБ · скачивается автоматически")
-        put("You can leave Un1box while it works.", "Вы можете свернуть Un1box, пока идёт работа.")
+        put("You can leave Un1box-iPhone5s while it works.", "Вы можете свернуть Un1box-iPhone5s, пока идёт работа.")
         put("Downloading, then preparing…", "Загрузка, затем подготовка…")
         put("Use my own file", "Выбрать свой файл")
         put("Save logs", "Сохранить журналы")
@@ -970,12 +970,12 @@ internal object I18nRu {
         put("Importing", "Импорт")
         put("Finishing up", "Завершение")
         // Firmware / Services / MainActivity / Exit diagnosis
-        put("Works on Un1box, but runs much slower than the other devices for now.", "Работает в Un1box, но пока значительно медленнее других устройств.")
+        put("Works on Un1box-iPhone5s, but runs much slower than the other devices for now.", "Работает в Un1box-iPhone5s, но пока значительно медленнее других устройств.")
         put("Device setup", "Настройка устройства")
         put("Tap to see its progress.", "Нажмите, чтобы посмотреть прогресс.")
-        put("Open Un1box to add it.", "Откройте Un1box, чтобы добавить его.")
+        put("Open Un1box-iPhone5s to add it.", "Откройте Un1box-iPhone5s, чтобы добавить его.")
         put("Couldn't prepare the device", "Не удалось подготовить устройство")
-        put("Open Un1box to see why.", "Откройте Un1box, чтобы узнать причину.")
+        put("Open Un1box-iPhone5s to see why.", "Откройте Un1box-iPhone5s, чтобы узнать причину.")
         put(", jailbroken", ", с джейлбрейком")
         put(", with a boot ROM", ", с boot ROM")
         put(", used anyway (not the version's own IPSW)", ", использовано принудительно (IPSW от другой версии)")
@@ -993,9 +993,9 @@ internal object I18nRu {
         put("Running. Tap to go back to it.", "Работает. Нажмите, чтобы вернуться.")
         put("That file is empty.", "Этот файл пуст.")
         put("That file isn't an IPSW.", "Этот файл не является IPSW.")
-        put("Un1box can't read that file.", "Un1box не может прочитать этот файл.")
+        put("Un1box-iPhone5s can't read that file.", "Un1box-iPhone5s не может прочитать этот файл.")
         put("Checking what it is…", "Определение файла…")
-        put("Couldn't save the logs: Un1box was closed while the save dialog was open. Try Export logs again.", "Не удалось сохранить журналы: Un1box был закрыт, пока было открыто окно сохранения. Попробуйте «Экспорт журналов» ещё раз.")
+        put("Couldn't save the logs: Un1box-iPhone5s was closed while the save dialog was open. Try Export logs again.", "Не удалось сохранить журналы: Un1box-iPhone5s был закрыт, пока было открыто окно сохранения. Попробуйте «Экспорт журналов» ещё раз.")
         put("the file couldn't be opened", "не удалось открыть файл")
         put("Logs saved", "Журналы сохранены")
         put("Log export failed", "Не удалось экспортировать журналы")
@@ -1109,7 +1109,7 @@ internal object I18nRu {
         Regex("^Preparation of (.+) cancelled\$") to "Подготовка \$1 отменена",
         Regex("^Preparation of (.+) failed: (.+)\$") to "Ошибка подготовки \$1: \$2",
         Regex("^Preparation of (.+) started\$") to "Подготовка \$1 начата",
-        Regex("^Un1box couldn't prepare this IPSW, so it may not support it\\. \\((.+)\\)\$") to "Un1box не смог подготовить этот IPSW; возможно, он не поддерживается. (\$1)",
+        Regex("^Un1box-iPhone5s couldn't prepare this IPSW, so it may not support it\\. \\((.+)\\)\$") to "Un1box-iPhone5s не смог подготовить этот IPSW; возможно, он не поддерживается. (\$1)",
         Regex("^Vibration: the guest's motor started \\(buzz (.+), motor pulses (.+)\\)\$") to "Вибрация: гостевой вибромотор запустился (вибраций: \$1, импульсов мотора: \$2)",
         Regex("^Microphone closed: (.+) frames pushed, (.+) dropped, guest port at (.+) Hz\$") to "Микрофон закрыт: передано кадров \$1, пропущено \$2, порт гостя \$3 Гц",
         Regex("^phone recorder running · ([^·]+) · (.+)\$") to "запись с телефона идёт · \$1 · \$2",
@@ -1117,11 +1117,11 @@ internal object I18nRu {
         Regex("^Android says: (.+) \\(status (.+)\\)(.+)\$") to "Android сообщает: \$1 (статус \$2)\$3",
         Regex("^Android says: (.+)\$") to "Android сообщает: \$1",
         Regex("^signal (.+)\$") to "сигнал \$1",
-        Regex("^Preparing runs on this phone, takes (.+) and needs about (.+) free\\. Un1box's guest tools are added for you\\.\$") to "Подготовка выполняется на этом телефоне, занимает \$1 и требует около \$2 свободного места. Гостевые инструменты Un1box добавляются автоматически.",
+        Regex("^Preparing runs on this phone, takes (.+) and needs about (.+) free\\. Un1box-iPhone5s's guest tools are added for you\\.\$") to "Подготовка выполняется на этом телефоне, занимает \$1 и требует около \$2 свободного места. Гостевые инструменты Un1box-iPhone5s добавляются автоматически.",
         Regex("^The app needs (.+), which (.+) doesn't have\\. It was built for a newer iOS than (.+)\\.\$") to "Приложению требуется \$1, которого нет в \$2. Оно собрано для более новой версии iOS, чем \$3.",
         Regex("^The app crashed inside (.+), part of iOS\\. The emulation is the likely cause, not the app\\.\$") to "Приложение упало внутри \$1 — части iOS. Вероятная причина — эмуляция, а не само приложение.",
-        Regex("^The app crashed in its own code \\((.+)\\)\\. The emulation can still be the cause if the app relied on something Un1box doesn't support yet\\.\$") to "Приложение упало в собственном коде (\$1). Если приложение полагалось на то, чего Un1box пока не поддерживает, причиной всё ещё может быть эмуляция.",
-        Regex("^The emulator's log shows the app called (.+) \\(id (\\d+)\\), a graphics function Un1box doesn't support yet, and got 0 back\\. If the app crashed right after, that is the likely cause\\.\$") to "Журнал эмулятора показывает, что приложение вызвало \$1 (id \$2) — графическую функцию, которую Un1box пока не поддерживает, и получило 0. Если приложение упало сразу после этого, это и есть вероятная причина.",
+        Regex("^The app crashed in its own code \\((.+)\\)\\. The emulation can still be the cause if the app relied on something Un1box-iPhone5s doesn't support yet\\.\$") to "Приложение упало в собственном коде (\$1). Если приложение полагалось на то, чего Un1box-iPhone5s пока не поддерживает, причиной всё ещё может быть эмуляция.",
+        Regex("^The emulator's log shows the app called (.+) \\(id (\\d+)\\), a graphics function Un1box-iPhone5s doesn't support yet, and got 0 back\\. If the app crashed right after, that is the likely cause\\.\$") to "Журнал эмулятора показывает, что приложение вызвало \$1 (id \$2) — графическую функцию, которую Un1box-iPhone5s пока не поддерживает, и получило 0. Если приложение упало сразу после этого, это и есть вероятная причина.",
         Regex("^Found (.+) in (.+)\$") to "\$1 найден в \$2",
         Regex("^(\\S+) s selected\$") to "Выбрано \$1 с",
         Regex("^firmwarekit (.+) failed \\(exit (\\d+)\\)\$") to "firmwarekit \$1 завершился с ошибкой (код выхода \$2)",
@@ -1148,7 +1148,7 @@ internal object I18nRu {
         Regex("^Guest start failed: (.+)\\. Writable state and private diagnostics retained\\.\$") to "Не удалось запустить гостевую систему: \$1. Записываемое состояние и приватная диагностика сохранены.",
         Regex("^Couldn't record the system log \\((.+)\\)\\.") to "Не удалось записать системный журнал (\$1).",
         Regex("^(.+) \\((.+)\\)\\. It is the same for every iOS version\\.\$") to "\$1 (\$2). Одинаково для всех версий iOS.",
-        Regex("^(.+) graphics provider unavailable: (.+)\\. Restart Un1box to reset the graphics driver\\.\$") to "Графический провайдер \$1 недоступен: \$2. Перезапустите Un1box, чтобы сбросить графический драйвер.",
+        Regex("^(.+) graphics provider unavailable: (.+)\\. Restart Un1box-iPhone5s to reset the graphics driver\\.\$") to "Графический провайдер \$1 недоступен: \$2. Перезапустите Un1box-iPhone5s, чтобы сбросить графический драйвер.",
         Regex("^Download failed: (.+)\$") to "Не удалось загрузить: \$1",
         Regex("^build (.+)\$") to "сборка \$1",
         Regex("^(\\d+) version\$") to "Версий: \$1",
@@ -1157,7 +1157,7 @@ internal object I18nRu {
         Regex("^Options for (.+)\$") to "Параметры для \$1",
         Regex("^Added (.+); stop the running device to switch to it\$") to "Добавлено \$1; чтобы переключиться на него, остановите работающее устройство",
         Regex("^Added the device, but could not name it \\\"(.+)\\\": (.+)\$") to "Устройство добавлено, но не удалось назвать его «\$1»: \$2",
-        Regex("^Added the device, but could not add Un1box's guest tools: (.+)\$") to "Устройство добавлено, но не удалось добавить гостевые инструменты Un1box: \$1",
+        Regex("^Added the device, but could not add Un1box-iPhone5s's guest tools: (.+)\$") to "Устройство добавлено, но не удалось добавить гостевые инструменты Un1box-iPhone5s: \$1",
         Regex("^Added the device, but could not finish setting it up: (.+)\$") to "Устройство добавлено, но не удалось завершить его настройку: \$1",
         Regex("^Installed (.+) apps\$") to "Установлено приложений: \$1",
         Regex("^Couldn't install (.+) apps\$") to "Не удалось установить приложений: \$1",
@@ -1198,7 +1198,7 @@ internal object I18nRu {
         Regex("^Could not download iOS (.+) \\((.+)\\)\$") to "Не удалось загрузить iOS \$1 (\$2)",
         Regex("^Could not download the boot file: (.+)\$") to "Не удалось загрузить загрузочный файл: \$1",
         Regex("^Looking up (.+)\$") to "Поиск \$1",
-        Regex("^This takes (.+)\\. You can leave Un1box; preparation continues in the background\\.\$") to "Это займёт около \$1. Вы можете выйти из Un1box — подготовка продолжится в фоне.",
+        Regex("^This takes (.+)\\. You can leave Un1box-iPhone5s; preparation continues in the background\\.\$") to "Это займёт около \$1. Вы можете выйти из Un1box-iPhone5s — подготовка продолжится в фоне.",
         Regex("^Released (.+)\$") to "Выпущено \$1",
         Regex("^It could not be added as a device: (.+)\$") to "Не удалось добавить его как устройство: \$1",
         Regex("^Frame times · (.+) frames\$") to "Время кадров · \$1 кадров",
