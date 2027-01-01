@@ -384,7 +384,7 @@ internal fun HomeButton(modifier: Modifier, case: CaseColour, home: HomeColour, 
         .border(BorderStroke(ring, polish), CircleShape),
         contentAlignment = Alignment.Center) {
         BoxWithConstraints(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-            Box(Modifier.size(maxWidth * 0.37f)
+            if (!touchId) Box(Modifier.size(maxWidth * 0.37f)
                 .border(BorderStroke(maxWidth * 0.012f, ornament.glyph), RoundedCornerShape(maxWidth * 0.10f)))
         }
     }
