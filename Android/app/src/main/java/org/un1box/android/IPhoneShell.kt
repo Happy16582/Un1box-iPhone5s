@@ -348,7 +348,7 @@ internal class DeviceShell(skin: DeviceSkin, private val hw: DeviceHardware) {
 
     private fun Canvas.topEdge() {
         val z = hw.keyDepth
-        if (!hw.isPod && hw != DeviceHardware.PHONE_5) jack(-18.5f, z)
+        if (!hw.isPod && hw != DeviceHardware.PHONE_5 && hw != DeviceHardware.PHONE_5S) jack(-18.5f, z)
         if (!hw.isPod && !hw.flat) {
             pill(-9f, z - 1.8f, 9f, z + 1.8f, ink)
             pill(-8.8f, z - 1.6f, 8.8f, z + 1.6f, if (hw.plastic) body else aluminium)
