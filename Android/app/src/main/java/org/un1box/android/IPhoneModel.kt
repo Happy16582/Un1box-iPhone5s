@@ -51,7 +51,7 @@ internal fun DeviceModel(
     val front = pose.facing > .006f
     Box(modifier.fillMaxSize().testTag("model_${hardware.board}"), contentAlignment = Alignment.Center) {
         if (charging != null) {
-            ChargerCable(charging, hardware == DeviceHardware.PHONE_5, skin, scale, pose, hardware.portDepth)
+            ChargerCable(charging, hardware == DeviceHardware.PHONE_5 || hardware == DeviceHardware.PHONE_5S, skin, scale, pose, hardware.portDepth)
         }
         // A sibling behind the screen never takes a drag that began in iOS.
         Box(Modifier.matchParentSize().pointerInput(Unit) {
