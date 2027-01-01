@@ -37,11 +37,11 @@ internal class DeviceShell(skin: DeviceSkin, private val hw: DeviceHardware) {
     private val ink = 0xff37393c.toInt()
     private val body = if (skin.case != CaseColour.ORIGINAL) skin.case.face.toArgb() else when {
         hw.plastic -> 0xff16171b.toInt()
-        hw == DeviceHardware.PHONE_5 -> 0xff444752.toInt()
+        hw == DeviceHardware.PHONE_5 || hw == DeviceHardware.PHONE_5S -> 0xff444752.toInt()
         else -> aluminium
     }
     private val keyMetal = when {
-        hw == DeviceHardware.PHONE_5 -> body
+        hw == DeviceHardware.PHONE_5 || hw == DeviceHardware.PHONE_5S -> body
         hw.flat || hw.plastic || hw == DeviceHardware.TOUCH_4 -> chrome
         else -> black
     }
@@ -305,7 +305,7 @@ internal class DeviceShell(skin: DeviceSkin, private val hw: DeviceHardware) {
                 dot(0f, y, 2.77f, black)
                 dot(0f, y, 2.55f, keyMetal)
                 dot(0f, y, 2.29f, body)
-                val glyph = if (hw == DeviceHardware.PHONE_5) chrome else ink
+                val glyph = if (hw == DeviceHardware.PHONE_5 || hw == DeviceHardware.PHONE_5S) chrome else ink
                 pill(-1.3f, y - .12f, 1.3f, y + .12f, glyph)
                 if (index == 0) pill(-.12f, y - 1.3f, .12f, y + 1.3f, glyph)
             }
@@ -364,7 +364,7 @@ internal class DeviceShell(skin: DeviceSkin, private val hw: DeviceHardware) {
 
     private fun Canvas.bottomEdge() {
         val z = hw.portDepth
-        if (hw == DeviceHardware.PHONE_5) {
+        if (hw == DeviceHardware.PHONE_5 || hw == DeviceHardware.PHONE_5S) {
             jack(-21.7f, 0f)
             pill(-4.5f, -1.7f, 4.5f, 1.7f, chrome)
             pill(-4.17f, -1.38f, 4.17f, 1.38f, Color.BLACK)
@@ -559,7 +559,7 @@ internal class DeviceShell(skin: DeviceSkin, private val hw: DeviceHardware) {
                 }
                 optics.lens(this, -21.95f, -55.55f, 2.96f, pose, .055f)
                 optics.microphone(this, -17.27f, -55.55f, .47f)
-                optics.flash(this, -13.25f, -55.55f, 1.8f, pose)
+                if (hw == DeviceHardware.PHONE_5S) {\n                    // iPhone 5s True Tone flash: two adjacent warm/cool LED emitters.\n                    optics.flash(this, -13.25f, -55.55f, 1.55f, pose)\n                    optics.flash(this, -10.75f, -55.55f, 1.55f, pose)\n                } else optics.flash(this, -13.25f, -55.55f, 1.8f, pose)
             }
             DeviceHardware.TOUCH, DeviceHardware.TOUCH_2, DeviceHardware.TOUCH_3, DeviceHardware.TOUCH_4 -> {
                 finish(pose, w, h, chrome, true)
@@ -594,7 +594,7 @@ internal class DeviceShell(skin: DeviceSkin, private val hw: DeviceHardware) {
         }
         capacityBadge(if (hw.isPod) 31.7f else 30.2f)
         translate(0f, printY)
-        if (hw == DeviceHardware.PHONE || hw == DeviceHardware.PHONE_5) paint.color = 0xff222328.toInt()
+        if (hw == DeviceHardware.PHONE || (hw == DeviceHardware.PHONE_5 || hw == DeviceHardware.PHONE_5S)) paint.color = 0xff222328.toInt()
         drawPath(originLine, paint)
         drawPath(modelLine, paint)
         if (hw.flat || hw.isPod) drawPath(compliance, paint)
