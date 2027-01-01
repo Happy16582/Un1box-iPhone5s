@@ -38,6 +38,7 @@ Discord：https://discord.gg/ZpEkAV47H9 · Telegram：https://t.me/hyperhle
 | iPhone 4 | 4.2.1、4.3.5 | **已验证，较慢** |
 | iPhone 4 | 6.1.3 | **已验证** |
 | iPad | 5.1.1 | **已验证** |
+| iPhone 5s | — | **仅硬件外观资料**：已建模 5s 机身和 A7/M7 参数，但当前固定版本的 QEMU 引擎没有 A7 机器，暂时无法准备或启动其固件。见[兼容性说明](docs/COMPATIBILITY.md)。 |
 | iPhone 5 | 10.3.4 | **实验性**：可以运行，但目前慢得多；在手机上准备需要 20 到 40 分钟、约 10 GB 空间。 |
 | [固件目录](Portable/firmware/firmware-catalog.json)中的其他设备 | iPhone OS 1 至 iOS 7 | 可以准备并尝试；[docs/COMPATIBILITY.md](docs/COMPATIBILITY.md) 记录了试过的结果。 |
 
