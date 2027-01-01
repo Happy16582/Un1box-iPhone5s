@@ -58,7 +58,7 @@ internal class SetupState {
 /**
  * First launch: a welcome that leads into preparing a device from an IPSW on the phone (PrepareScreen). Its advanced
  * path, also reached from Add a device, adds device files the user already has: an iOS system and boot file, or one
- * folder holding them. Then the device is created and offered to start. Guest tools come with Un1box.
+ * folder holding them. Then the device is created and offered to start. Guest tools come with Un1box-iPhone5s.
  */
 @OptIn(androidx.compose.ui.ExperimentalComposeUiApi::class)
 @Composable
@@ -99,15 +99,15 @@ private fun Welcome(onPrepare: () -> Unit, onImport: () -> Unit, onFiles: () -> 
             Icon(LtIcons.Phone, null, Modifier.size(36.dp), tint = Color.White)
         }
         Spacer(Modifier.height(28.dp))
-        Text("Un1box", style = MaterialTheme.typography.headlineLarge)
+        Text("Un1box-iPhone5s", style = MaterialTheme.typography.headlineLarge)
         Spacer(Modifier.height(8.dp))
         Text("Classic iPod touch and iPhone software, running on your phone.", style = MaterialTheme.typography.titleMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant)
         Spacer(Modifier.height(36.dp))
-        Text("Un1box sets up a device for you, right on this phone:", style = MaterialTheme.typography.bodyMedium)
+        Text("Un1box-iPhone5s sets up a device for you, right on this phone:", style = MaterialTheme.typography.bodyMedium)
         Spacer(Modifier.height(16.dp))
         Need(LtIcons.Phone, "Choose a device and iOS version", "The iPod touch 2G on iOS 3.1.3 is the easiest place to start")
-        Need(LtIcons.Download, "Un1box downloads it", "iOS comes from Apple, or the Internet Archive when Apple no longer has it")
+        Need(LtIcons.Download, "Un1box-iPhone5s downloads it", "iOS comes from Apple, or the Internet Archive when Apple no longer has it")
         Need(LtIcons.Layers, "And prepares it", "From a minute to half an hour, with 1.5 to 10 GB free")
         Spacer(Modifier.height(40.dp))
         Button(onClick = onPrepare, modifier = Modifier.align(Alignment.CenterHorizontally).height(44.dp).testTag("setup_start"), contentPadding = PaddingValues(horizontal = 32.dp)) {
@@ -138,7 +138,7 @@ private fun Need(icon: ImageVector, title: String, detail: String) {
 private fun GuideLink(modifier: Modifier = Modifier) {
     val context = LocalContext.current
     TextButton(onClick = { context.startActivity(Intent(Intent.ACTION_VIEW,
-        Uri.parse("https://github.com/KlugKlugTG/Un1box/blob/main/docs/ASSETS.md"))) }, modifier = modifier) {
+        Uri.parse("https://github.com/Happy16582/Un1box-iPhone5s/blob/main/docs/ASSETS.md"))) }, modifier = modifier) {
         Text("Where do I get these?")
     }
 }
@@ -153,7 +153,7 @@ private fun Files(state: SetupState, onPickFolder: () -> Unit, onPickSystem: () 
         Text("For a device prepared elsewhere, such as on a computer: its iOS system (.itbase) and, for the iPod touch 1G and 2G and the original iPhone, its boot file.",
             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         Spacer(Modifier.height(20.dp))
-        FileRow(LtIcons.Folder, "Choose a folder", state.scanned ?: "Un1box finds the files in it", null, onPickFolder, "setup_folder", action = true)
+        FileRow(LtIcons.Folder, "Choose a folder", state.scanned ?: "Un1box-iPhone5s finds the files in it", null, onPickFolder, "setup_folder", action = true)
         FileRow(LtIcons.Layers, "iOS system", "Required · .itbase", state.system, onPickSystem, "setup_system")
         // Only the iPod touch 1G and 2G and the original iPhone boot from a boot ROM; a system known to be for
         // another device needs none.
@@ -214,7 +214,7 @@ private fun Creating(phase: String, progress: Float) {
         if (progress >= 0) LinearProgressIndicator(progress = { progress.coerceIn(0f, 1f) }, Modifier.fillMaxWidth())
         else LinearProgressIndicator(Modifier.fillMaxWidth())
         Spacer(Modifier.height(12.dp))
-        Text("Keep Un1box open until it finishes.", style = MaterialTheme.typography.bodySmall,
+        Text("Keep Un1box-iPhone5s open until it finishes.", style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)
     }
 }
