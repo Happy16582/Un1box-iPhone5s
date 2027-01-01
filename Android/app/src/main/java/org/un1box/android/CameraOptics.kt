@@ -93,6 +93,30 @@ internal class CameraOptics {
         restore()
     }
 
+    /** The iPhone 5s True Tone unit: one circular diffuser containing warm and cool emitters. */
+    fun flashDual(c: Canvas, x: Float, y: Float, r: Float, pose: PhonePose) = with(c) {
+        save()
+        translate(x, y)
+        scale(r, r)
+        disc(1f, rim)
+        disc(.93f, reflector)
+        paint.color = 0xffe7d2a0.toInt()
+        drawOval(-.48f, -.27f, -.04f, .27f, paint)
+        paint.color = 0xffe5e9e9.toInt()
+        drawOval(.04f, -.27f, .48f, .27f, paint)
+        paint.style = Paint.Style.STROKE
+        paint.strokeWidth = .028f
+        paint.color = 0x55ffffff
+        repeat(7) { drawCircle(0f, 0f, .36f + .065f * it, paint) }
+        paint.color = 0x8cffffff.toInt()
+        paint.strokeWidth = .05f
+        drawArc(-.72f, -.72f, .72f, .72f, 185f + pose.sy * 40f, 60f, false, paint)
+        paint.style = Paint.Style.FILL
+        rotate(pose.sy * 28f)
+        disc(.86f, reflection)
+        restore()
+    }
+
     fun flash(c: Canvas, x: Float, y: Float, r: Float, pose: PhonePose) = with(c) {
         save()
         translate(x, y)
