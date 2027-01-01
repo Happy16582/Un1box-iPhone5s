@@ -11,7 +11,7 @@ internal static class Program
     {
         ApplicationConfiguration.Initialize();
         try { Application.Run(new MainWindow()); }
-        catch (Exception e) { MessageBox.Show(e.ToString(), "LightTouch Windows preview", MessageBoxButtons.OK, MessageBoxIcon.Error); }
+        catch (Exception e) { MessageBox.Show(e.ToString(), "Un1box-iPhone5s Windows preview", MessageBoxButtons.OK, MessageBoxIcon.Error); }
     }
 }
 
@@ -28,7 +28,7 @@ internal sealed class MainWindow : Form
     private bool paused;
     public MainWindow()
     {
-        Text = "LightTouch — Windows compile preview"; Size = new Size(1050, 700); MinimumSize = new Size(850, 550);
+        Text = "Un1box-iPhone5s — Windows preview"; Size = new Size(1050, 700); MinimumSize = new Size(850, 550);
         var layout = new TableLayoutPanel { Dock = DockStyle.Fill, RowCount = 4, ColumnCount = 1, Padding = new Padding(12) };
         layout.RowStyles.Add(new RowStyle(SizeType.AutoSize)); layout.RowStyles.Add(new RowStyle(SizeType.AutoSize));
         layout.RowStyles.Add(new RowStyle(SizeType.Percent, 100)); layout.RowStyles.Add(new RowStyle(SizeType.AutoSize));
