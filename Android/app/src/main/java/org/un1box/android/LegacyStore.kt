@@ -66,7 +66,7 @@ data class StoreCopy(val ipaId: Int, val version: String, val size: Long?, val m
  */
 object LegacyStore {
     private const val BASE = "https://legacystore.app"
-    private val USER_AGENT = "Un1boxAndroid/${BuildConfig.VERSION_NAME} (+https://github.com/KlugKlugTG/Un1box)"
+    private val USER_AGENT = "Un1box-iPhone5sAndroid/${BuildConfig.VERSION_NAME} (+https://github.com/Happy16582/Un1box-iPhone5s)"
     private const val JSON_LIMIT = 8 shl 20
     private const val DOWNLOAD_LIMIT = 2L shl 30
     /** Archived copies whose executable is cut short (no device can load it), each with an intact copy of the same version. */
@@ -92,7 +92,7 @@ object LegacyStore {
             reason.startsWith("requires_ios_") -> "Requires iOS " + reason.removePrefix("requires_ios_")
             reason.startsWith("capability:!") || reason.endsWith("device_family") || reason == "family_not_requested" -> "Not made for this device"
             reason.startsWith("capability:") -> "Needs hardware this device does not have"
-            reason == "encrypted" -> "Encrypted — cannot open in Un1box"
+            reason == "encrypted" -> "Encrypted — cannot open in Un1box-iPhone5s"
             reason == "unavailable" -> "Download no longer available"
             reason == "not_analyzed" -> "Not checked for compatibility yet"
             else -> "Not compatible with this device"
@@ -116,7 +116,7 @@ object LegacyStore {
                 // HttpURLConnection never follows a redirect across protocols, so an https
                 // request cannot be downgraded; the final URL is checked again below.
                 val code = try { connection.responseCode } catch (e: java.net.UnknownHostException) {
-                    throw StoreError("Could not reach Legacy Store. Check your connection, and that Un1box is allowed network access in Android's app settings.")
+                    throw StoreError("Could not reach Legacy Store. Check your connection, and that Un1box-iPhone5s is allowed network access in Android's app settings.")
                 } catch (e: java.io.IOException) {
                     throw StoreError("Could not connect to Legacy Store: ${e.message}")
                 }
