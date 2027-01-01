@@ -38,7 +38,8 @@ internal enum class DeviceHardware(
         PHONE -> DeviceSkin.iphone2g.copy(earpiece = GlassDetail(30.5f, 11.6f, 11f, 1.65f))
         PHONE_3G, PHONE_3GS -> DeviceSkin.iphone3g
         PHONE_4 -> DeviceSkin.iphone4
-        PHONE_5 -> DeviceSkin.iphone5\n        PHONE_5S -> DeviceSkin.iphone5s
+        PHONE_5 -> DeviceSkin.iphone5
+        PHONE_5S -> DeviceSkin.iphone5s
         TOUCH -> DeviceSkin.ipodTouch2.copy(width = 61.8f, screenLeft = 5.95f, corner = 7.5f)
         TOUCH_2, TOUCH_3 -> DeviceSkin.ipodTouch2.copy(width = 61.8f, screenLeft = 5.95f)
         TOUCH_4 -> DeviceSkin.ipodTouch4
@@ -46,6 +47,7 @@ internal enum class DeviceHardware(
     }
 
     companion object {
-        fun forBoard(board: String?) = entries.firstOrNull { it.board == board } ?:\n            if (board == "n53ap") PHONE_5S else null
+        fun forBoard(board: String?) = entries.firstOrNull { it.board == board } ?:
+            if (board == "n53ap") PHONE_5S else null
     }
 }
