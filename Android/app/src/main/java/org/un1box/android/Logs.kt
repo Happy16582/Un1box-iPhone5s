@@ -90,7 +90,7 @@ internal object Logs {
                 val target = if (head.length() < spec.head) head else tailFile()
                 FileOutputStream(target, true).use { it.write(bytes, offset, length) }
             } catch (_: Exception) {
-                // A full disk or a removed folder must never take Un1box down with it.
+                // A full disk or a removed folder must never take Un1box-iPhone5s down with it.
             }
         }
         private fun tailFile(): File {
@@ -110,7 +110,7 @@ internal object Logs {
 }
 
 /**
- * Un1box's own log (`app`): what the app did and what went wrong, a line per event, from any of its processes.
+ * Un1box-iPhone5s's own log (`app`): what the app did and what went wrong, a line per event, from any of its processes.
  * The main process starts a generation when it opens ([start]); the worker processes [attach].
  */
 internal object AppLog {
@@ -118,13 +118,13 @@ internal object AppLog {
     private var processName = "main"
     private val stamp = SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS", Locale.US)
 
-    /** The main process, when Un1box opens: the previous run becomes `app.prev`. */
+    /** The main process, when Un1box-iPhone5s opens: the previous run becomes `app.prev`. */
     @Synchronized fun start(context: Context) {
         if (writer != null) return
         val dir = Logs.dir(context)
         Logs.newGeneration(dir, Logs.APP.name)
         open(context, dir)
-        i("Un1box ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE}, ${BuildConfig.GIT_COMMIT}${if (BuildConfig.DEBUG) ", debug" else ""}) opened")
+        i("Un1box-iPhone5s ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE}, ${BuildConfig.GIT_COMMIT}${if (BuildConfig.DEBUG) ", debug" else ""}) opened")
         i("Android ${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT}, ${Build.FINGERPRINT}); ${Build.MANUFACTURER} ${Build.MODEL}" +
             (if (Build.VERSION.SDK_INT >= 31) "; ${Build.SOC_MANUFACTURER} ${Build.SOC_MODEL}" else "; ${Build.HARDWARE}") +
             "; ${Build.SUPPORTED_ABIS.firstOrNull() ?: "?"}; page ${android.system.Os.sysconf(android.system.OsConstants._SC_PAGESIZE)}")
@@ -151,7 +151,7 @@ internal object AppLog {
     fun e(message: String, error: Throwable? = null) = line('E', if (error == null) message else "$message: ${android.util.Log.getStackTraceString(error).trimEnd()}")
 
     private fun line(level: Char, message: String) {
-        android.util.Log.println(when (level) { 'E' -> android.util.Log.ERROR; 'W' -> android.util.Log.WARN; else -> android.util.Log.INFO }, "Un1box", message)
+        android.util.Log.println(when (level) { 'E' -> android.util.Log.ERROR; 'W' -> android.util.Log.WARN; else -> android.util.Log.INFO }, "Un1box-iPhone5s", message)
         val out = writer ?: return
         val time = synchronized(stamp) { stamp.format(Date()) }
         out.write("$time ${Process.myPid()} $processName $level $message\n".toByteArray())
