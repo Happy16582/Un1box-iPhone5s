@@ -672,7 +672,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
             val stopWatching = watchTransfer(worker, state)
             val result = try {
                 (contentResolver.openFileDescriptor(uri, "w") ?: error("the file couldn't be opened")).let { out ->
-                    worker.exportDevice(device.id, out, "Un1box ${BuildConfig.VERSION_NAME} (Android)").also { runCatching { out.close() } }
+                    worker.exportDevice(device.id, out, "Un1box-iPhone5s ${BuildConfig.VERSION_NAME} (Android)").also { runCatching { out.close() } }
                 }
             } catch (e: Exception) { e.message ?: "the device worker stopped" } finally { stopWatching() }
             val seconds = (SystemClock.elapsedRealtime() - started) / 1000.0
@@ -909,7 +909,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
         Thread({
             try {
                 val uri = saveHitchReport(applicationContext, data, from, to)
-                handler.post { hitchSaving = false; hitchReport = uri; hitchNotice = "Saved to Download/Un1box" }
+                handler.post { hitchSaving = false; hitchReport = uri; hitchNotice = "Saved to Download/Un1box-iPhone5s" }
             } catch (e: Exception) { handler.post { hitchSaving = false; hitchNotice = "Could not save: ${e.message}" } }
         }, "hitch-report").start()
     }
@@ -989,7 +989,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
     }
     private fun createDevice() {
         val system = setup.system ?: return
-        val worker = engine ?: run { setup.error = "Un1box is still starting; try again in a moment."; return }
+        val worker = engine ?: run { setup.error = "Un1box-iPhone5s is still starting; try again in a moment."; return }
         val rom = setup.rom; val requested = setup.name.trim()
         val before = records.mapNotNull { it.getString("id") }.toSet()
         setup.step = SetupStep.CREATING; setup.error = ""; setup.phase = ""; busy = true
@@ -1343,7 +1343,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
                             if (total > 0) handler.post { prep.ipswChecking = "Copying and checking… ${done * 100 / total}%" }
                         }
                     }
-                } ?: throw IpswRefused("Un1box can't read that file.")
+                } ?: throw IpswRefused("Un1box-iPhone5s can't read that file.")
                 val sha1 = digest.digest().joinToString("") { "%02x".format(it) }
                 if (chosen.sha1.isNotEmpty() && sha1 == chosen.sha1) {
                     val target = File(partial.parentFile, chosen.fileName)
@@ -1528,7 +1528,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
                     if (providerError.isNotEmpty()) {
                         handler.post {
                             if (engine?.asBinder() == worker.asBinder()) {
-                                error = "${graphicsProvider.label} graphics provider unavailable: $providerError. Restart Un1box to reset the graphics driver."
+                                error = "${graphicsProvider.label} graphics provider unavailable: $providerError. Restart Un1box-iPhone5s to reset the graphics driver."
                                 status = "failed"
                                 guestStartRequested = false
                             }
@@ -1598,7 +1598,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
                 val values = ContentValues().apply {
                     put(MediaStore.Images.Media.DISPLAY_NAME, File(path).name)
                     put(MediaStore.Images.Media.MIME_TYPE, "image/png")
-                    put(MediaStore.Images.Media.RELATIVE_PATH, "Pictures/Un1box")
+                    put(MediaStore.Images.Media.RELATIVE_PATH, "Pictures/Un1box-iPhone5s")
                     put(MediaStore.Images.Media.IS_PENDING, 1)
                 }
                 val uri = contentResolver.insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, values) ?: error("Cannot create screenshot")
@@ -1607,7 +1607,7 @@ class MainActivity : ComponentActivity(), SensorEventListener, GuestHost {
                     values.clear(); values.put(MediaStore.Images.Media.IS_PENDING, 0)
                     contentResolver.update(uri, values, null, null)
                 } catch (e: Exception) { contentResolver.delete(uri, null, null); throw e }
-                handler.post { notice = "Screenshot saved to Pictures/Un1box" }
+                handler.post { notice = "Screenshot saved to Pictures/Un1box-iPhone5s" }
             } catch (e: Exception) { handler.post { error = e.message ?: "Screenshot failed" } }
         }, "screenshot").start()
     }
