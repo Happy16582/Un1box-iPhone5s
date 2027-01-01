@@ -105,7 +105,7 @@ internal fun formatBytes(bytes: Long): String = when {
     else -> "%.0f KB".format(bytes / 1024.0)
 }
 
-/** A page of what Un1box knows about one device: its model and iOS, the hardware it stands for, the space it takes. */
+/** A page of what Un1box-iPhone5s knows about one device: its model and iOS, the hardware it stands for, the space it takes. */
 @OptIn(androidx.compose.ui.ExperimentalComposeUiApi::class)
 @Composable
 internal fun DeviceDetails(device: DeviceSummary, onClose: () -> Unit) {
@@ -132,7 +132,7 @@ internal fun DeviceDetails(device: DeviceSummary, onClose: () -> Unit) {
                         identity?.optString("wifi-mac")?.takeIf { it.isNotEmpty() }?.let { Fact("Wi-Fi address", it) }
                     }
                     boardSpecs(device.board)?.let { s ->
-                        Section("Hardware", "As on the real device; Un1box emulates it, so speed depends on your phone.") {
+                        Section("Hardware", "As on the real device; Un1box-iPhone5s emulates it, so speed depends on your phone.") {
                             Fact("Chip", s.chip)
                             Fact("CPU", s.cpu)
                             Fact("GPU", s.gpu)
@@ -154,7 +154,7 @@ internal fun DeviceDetails(device: DeviceSummary, onClose: () -> Unit) {
                             if (u.logBytes > 0) Fact("Engine logs", formatBytes(u.logBytes))
                         }
                     }
-                    Section("Un1box") {
+                    Section("Un1box-iPhone5s") {
                         f?.toolsSerial?.let { Fact("Guest tools", "Serial $it" + if (f.toolsVerdict == "good") "" else " (${f.toolsVerdict})") }
                         f?.created?.let { created ->
                             Fact("Prepared", runCatching { DateTimeFormatter.ofLocalizedDateTime(FormatStyle.MEDIUM)
