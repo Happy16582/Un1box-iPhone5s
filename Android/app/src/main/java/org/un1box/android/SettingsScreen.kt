@@ -197,8 +197,8 @@ internal fun SettingsScreen(host: GuestHost, onBack: () -> Unit) {
                 }
                 SettingsGroup("About") {
                     ActionRow(LtIcons.Info, "Un1box-iPhone5s ${BuildConfig.VERSION_NAME}", "Classic iOS for Android") {}
-                    ActionRow(LtIcons.Code, "Source code", "github.com/Happy16582/Un1box-iPhone5s-iPhone5s") {
-                        context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/Happy16582/Un1box-iPhone5s-iPhone5s")))
+                    ActionRow(LtIcons.Code, "Source code", "github.com/Happy16582/Un1box-iPhone5s") {
+                        context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/Happy16582/Un1box-iPhone5s")))
                     }
                     ActionRow(LtIcons.File, "Open source licenses", null, tag = "open_licenses") { host.openLicenses() }
                     Text("版权归 KlugKlugTG 所有", style = MaterialTheme.typography.bodySmall,
