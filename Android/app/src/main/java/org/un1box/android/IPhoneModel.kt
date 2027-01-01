@@ -111,7 +111,7 @@ internal fun DeviceModel(
                 }
             })
             HomeButton(Modifier.offset(mm((skin.width - skin.homeDiameter) / 2), mm(skin.homeCenterY - skin.homeDiameter / 2))
-                .size(mm(skin.homeDiameter)), skin.case, skin.home, !preview && front, enabled, button, haptic)
+                .size(mm(skin.homeDiameter)), skin.case, skin.home, !preview && front, enabled, button, haptic, skin.touchId)
         }
         if (!preview && enabled) {
             for (key in shell.keys) {
