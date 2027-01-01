@@ -49,13 +49,13 @@ internal object GuestCrashDiagnosis {
         // and the bridge had no guest-side memory to hand back from glMapBuffer.
         if (engine.any { it.contains("REFUSED map:no-guest-copy") }) {
             return "The emulator's log shows glMapBuffer had no device memory to hand back: the app created the " +
-                "buffer with a NULL data pointer, so the emulator returned 0. That is a gap in Un1box's graphics " +
+                "buffer with a NULL data pointer, so the emulator returned 0. That is a gap in Un1box-iPhone5s's graphics " +
                 "support, not an app-version mismatch."
         }
         // An entry point that answered nothing is the stronger evidence of the two, so it wins wherever it is.
         engine.asReversed().firstNotNullOfOrNull { Regex("""UNHANDLED (\w+) \(id (\d+)\)""").find(it) }
             ?.let { return "The emulator's log shows the app called ${it.groupValues[1]} (id ${it.groupValues[2]}), a " +
-                "graphics function Un1box doesn't support yet, and got 0 back. If the app crashed right after, " +
+                "graphics function Un1box-iPhone5s doesn't support yet, and got 0 back. If the app crashed right after, " +
                 "that is the likely cause." }
         // draw-error is the app's own GL error, reported back to it as on hardware; common and rarely fatal.
         engine.asReversed().firstNotNullOfOrNull { Regex("""REFUSED (?!draw-error)(\S+)""").find(it) }
