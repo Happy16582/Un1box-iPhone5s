@@ -74,7 +74,7 @@ internal fun CustomizationScreen(settings: AppSettings, board: String?, onClose:
                 contentAlignment = Alignment.Center) {
                 DevicePreview(skin.withCase(settings.caseColour).withHome(settings.homeColour), hardware,
                     charging = if (tab == 1 && settings.chargerAnimation) previewPlugged else null,
-                    lightning = board == DeviceHardware.PHONE_5.board)
+                    lightning = board == DeviceHardware.PHONE_5.board || board == DeviceHardware.PHONE_5S.board || board == "n53ap")
             }
             LazyColumn(contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
                 verticalArrangement = Arrangement.spacedBy(8.dp)) {
