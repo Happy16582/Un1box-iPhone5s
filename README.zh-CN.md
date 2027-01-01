@@ -22,7 +22,7 @@ Discord：https://discord.gg/ZpEkAV47H9 · Telegram：https://t.me/hyperhle
 ## 下载
 
 [发布页](https://github.com/Happy16582/Un1box-iPhone5s-iPhone5s/releases)。CI 每次提交都会构建，工作流的 `app_version` 输入
-（默认 9.0）就是设置里显示的版本号。纯 Chestnut 版本（含桌面构建）在上游
+（默认 9.0）就是设置里显示的版本号。上游 Chestnut 版本（含桌面构建）在
 [upstream](https://github.com/blake-lucas/Chestnut/releases/latest)，v0.0.16。Un1box-iPhone5s 仍处于早期，版本之间
 可能有变化。
 
@@ -47,8 +47,8 @@ Discord：https://discord.gg/ZpEkAV47H9 · Telegram：https://t.me/hyperhle
 | 平台 | 构建形式 | 状态 |
 | --- | --- | --- |
 | **Android** | APK，ARM64（Android 10+） | **这就是 Un1box-iPhone5s。** 在 Poco F3 与 Pixel 10 上测试。图形、音频、触摸、倾斜、后置摄像头和 IPA 安装均可用；Legacy Store 可以像浏览网页一样浏览，并能在后台排队安装。 |
-| Linux | x86_64 AppImage | Chestnut 前端。启动、输入、加速图形、音频、Legacy Store 和 IPA 安装均可用；用 `firmwarekit` 准备设备。 |
-| Windows | x86_64 ZIP | Chestnut 预览版。启动、图形、音频和商店安装已有用户确认。还不能准备设备：请复制已准备好的 `.itbase`。 |
+| Linux | x86_64 AppImage | Un1box-iPhone5s 桌面前端。启动、输入、加速图形、音频、Legacy Store 和 IPA 安装均可用；用 `firmwarekit` 准备设备。 |
+| Windows | x86_64 ZIP | Un1box-iPhone5s 预览版。启动、图形、音频和商店安装已有用户确认。还不能准备设备：请复制已准备好的 `.itbase`。 |
 | macOS | Apple Silicon 应用 ZIP | 共用的桌面 UI 可以构建并打包；客户机服务尚未完全验证，需要 macOS 26。上游的 [Light Touch for Mac](https://github.com/samhenrigold/LightTouchMac/releases) 才是经过测试的 Mac 应用。 |
 
 ## 快速上手
